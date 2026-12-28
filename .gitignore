@@ -1,0 +1,13 @@
+# lo que la app o Python dejan al ejecutarse
+__pycache__/
+*.pyc
+*.log
+*.log.1
+xboxgip_original.json
+drivers_puestos.txt
+# de Microsoft: va solo en el instalador
+app/drivers/VC_redist.x64.exe
+# el lanzador (app/lanzador/hacer_lanzador.py)
+app/lanzador/*.exe
+app/lanzador/*.dll
+app/lanzador/pyvenv.cfg

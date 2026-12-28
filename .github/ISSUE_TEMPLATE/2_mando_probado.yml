@@ -1,0 +1,40 @@
+name: I tested a controller · He probado un mando
+description: It works, or part of it doesn't. Both help · Funciona, o una parte no. Las dos cosas ayudan
+labels: [controller]
+body:
+  - type: input
+    id: mando
+    attributes:
+      label: Controller · Mando
+      description: Brand and model · Marca y modelo
+    validations: {required: true}
+  - type: dropdown
+    id: conexion
+    attributes:
+      label: Connection · Conexión
+      options: [Cable, Bluetooth, Receiver · Receptor]
+    validations: {required: true}
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: ["11", "10"]
+    validations: {required: true}
+  - type: checkboxes
+    id: bien
+    attributes:
+      label: What works · Lo que funciona
+      description: Leave blank what fails or your controller doesn't have · Deja sin marcar lo que falla o tu mando no tiene
+      options:
+        - label: The app recognizes it · La app lo reconoce
+        - label: All buttons, sticks and triggers · Todos los botones, palancas y gatillos
+        - label: Vibration · Vibración
+        - label: In a game, no button counts twice · En un juego, ningún botón cuenta dos veces
+        - label: Gyro · Giroscopio
+        - label: Touchpad · Panel táctil
+        - label: Light bar · Barra de luz
+        - label: On exit, the controller works as usual · Al salir, el mando funciona como siempre
+  - type: textarea
+    id: mas
+    attributes:
+      label: What failed, or anything else · Qué falló, o cualquier otra cosa

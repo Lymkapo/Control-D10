@@ -1,0 +1,52 @@
+CONTROL D10 · PROGRAMAS DE TERCEROS / THIRD-PARTY SOFTWARE
+
+Control D10: Copyright (C) 2026 Lymkapo. GNU GPL versión 3 / version 3 (LICENSE.txt).
+Es Python: el código fuente es lo mismo que se ejecuta, en la carpeta «app».
+It is written in Python: the source code is the very same files that run, in the "app" folder.
+
+Lo de abajo es de sus autores y conserva su propia licencia. Los textos completos están en la carpeta «licencias» del programa
+instalado, en «app\drivers\LICENCIAS.txt» y al final de este archivo.
+Everything below belongs to its authors and keeps its own license. The full texts are in the "licencias" folder of the installed
+program, in "app\drivers\LICENCIAS.txt" and at the end of this file.
+
+  HidHide 1.5.230       MIT             github.com/nefarius/HidHide       app\drivers\LICENCIAS.txt
+  ViGEmBus 1.22.0       BSD-3-Clause    github.com/nefarius/ViGEmBus      app\drivers\LICENCIAS.txt
+  Visual C++ 14.30 x64  de Microsoft / Microsoft's own terms             app\drivers\LICENCIAS.txt
+  ViGEmClient           MIT             github.com/nefarius/ViGEmClient   aquí abajo / below
+  vgamepad              MIT             github.com/yannbouteiller/vgamepad    licencias\vgamepad
+  Python 3.12           PSF-2.0         python.org                        licencias\Python.txt
+  Lo que lleva Python / Bundled with Python (Tcl/Tk, bzip2, libffi, expat, zlib, libmpdec…)
+                                                                          licencias\Python.txt, licencias\Python_incorporado.txt
+  Pillow                MIT-CMU         python-pillow.github.io           licencias\PIL
+  NumPy                 BSD-3-Clause    numpy.org                         licencias\numpy
+  (Pillow y NumPy llevan dentro otras bibliotecas: sus licencias están en esos mismos archivos.)
+  (Pillow and NumPy include other libraries: their licenses are in those same files.)
+
+Cambios / Changes: el Python incluido está recortado (sin pruebas, IDLE, pip ni OpenSSL) y «Control D10.exe» es su pythonw.exe
+con otro nombre e icono. Todo lo demás va sin cambios.
+The bundled Python is trimmed (no tests, IDLE, pip or OpenSSL) and "Control D10.exe" is its pythonw.exe with another name and
+icon. Everything else is unchanged.
+
+==================== ViGEmClient ====================
+
+MIT License
+
+Copyright (c) 2018 Benjamin Höglinger-Stelzer
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

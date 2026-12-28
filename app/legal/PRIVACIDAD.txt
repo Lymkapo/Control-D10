@@ -1,0 +1,77 @@
+CONTROL D10 · PRIVACIDAD Y PERMISOS
+
+En pocas palabras: la app no se conecta a internet y no envía nada a nadie. No tiene cuentas, anuncios ni estadísticas.
+Todo lo que guarda se queda en tu PC.
+
+
+QUÉ GUARDA Y DÓNDE
+
+  %APPDATA%\Control D10
+      Tus perfiles y ajustes, los mandos que añades (nombre, modelo, número de serie y puerto) y los juegos que unes a un perfil.
+      También tres registros cortos: fallos de la app, cortes de conexión del mando y lo que se hizo al iniciar Windows.
+  %LOCALAPPDATA%\Control D10
+      Dibujos de los mandos ya hechos, para abrir más rápido.
+  La carpeta del programa
+      Registros de lo que se hizo con permiso de administrador.
+
+«Copiar informe» (en Ajustes) solo copia un texto al portapapeles. Antes quita tu nombre de usuario, el del PC y los números
+de serie. Tú decides si lo pegas en algún sitio.
+
+
+QUÉ MIRA MIENTRAS ESTÁ ABIERTA
+
+  - Los mandos conectados y lo que pulsas en ellos.
+  - Los nombres de los programas abiertos y cuál está delante: para cambiar de perfil con el juego y para «Dónde funciona».
+  - El teclado y el ratón, solo cuando los usas como mando: tiene que ver cada tecla para convertirla en un botón.
+    No guarda lo que escribes. F8 lo suelta todo.
+  - El registro de Windows sobre aparatos USB, solo si el mando se corta, para saber si fue el cable.
+  - El trozo de pantalla que queda detrás de sus propias ventanas, para dibujarlas. No se guarda.
+
+
+PARA QUÉ PIDE PERMISO DE ADMINISTRADOR
+
+Windows te lo pregunta cada vez. La app solo lo pide para esto:
+
+  1. Instalar y desinstalar Control D10.
+  2. Poner los drivers HidHide y ViGEmBus y, para HidHide, Visual C++ de Microsoft, si faltan.
+  3. Con un mando de Xbox en la Ranura 1: cerrar un acceso de Windows que se llama XboxGIP, y volver a abrirlo al terminar.
+     Por ahí los navegadores y algunos juegos ven todos los mandos de Xbox, aunque estén escondidos, y cada botón contaría dos
+     veces. Mientras está cerrado, solo pueden usarlo Windows y los administradores. No cambia ningún archivo ni el Registro:
+     si algo sale mal, al reiniciar Windows queda como siempre.
+  4. «Reconectar» un EasySMX D10: es como desenchufarlo y volver a enchufarlo.
+
+
+QUÉ CAMBIA EN WINDOWS SIN PEDIR PERMISO
+
+  - Mientras un mando está en la Ranura 1, HidHide lo esconde a los demás programas. Al quitarlo o al salir, vuelve a verse.
+  - Al iniciar Windows se ejecuta un momento «Control D10 · devolver el mando»: si se fue la luz con un mando escondido, lo
+    devuelve y se cierra.
+
+Al desinstalar se deshace todo eso. Los drivers y tus ajustes se quedan, salvo que digas que se borren.
+
+
+DRIVERS
+
+HidHide y ViGEmBus son de Nefarius Software Solutions e.U. y van tal como los publica su autor, con su firma. ViGEmBus ya no
+recibe versiones nuevas: funciona, pero nadie lo arreglará si un Windows futuro lo rompe.
+
+HidHide trae su propio buscador de actualizaciones (nefarius_HidHide_Updater), que Windows abre al iniciar sesión y una vez al
+día. Ese programa sí usa internet; no es de Control D10 ni recibe nada de él. Si no lo quieres, desactívalo en el
+Administrador de tareas (Aplicaciones de arranque) y en el Programador de tareas.
+
+
+JUEGOS CON ANTITRAMPAS
+
+No uses Control D10 en ellos. Pueden tomar un mando virtual por una trampa y bloquear tu cuenta. La app no intenta ocultarse.
+
+
+SIN GARANTÍA
+
+Control D10 es gratis y de código abierto (GNU GPL versión 3, archivo LICENSE.txt). Se ofrece tal cual, sin garantía de ningún
+tipo, y la usas bajo tu responsabilidad.
+
+
+MARCAS
+
+Control D10 no es una app oficial. No tiene relación con Microsoft, Sony, Nintendo ni EasySMX. Xbox, PlayStation, DualShock,
+DualSense, Nintendo Switch, EasySMX y los demás nombres y signos son de sus dueños: aquí solo dicen con qué mandos funciona.

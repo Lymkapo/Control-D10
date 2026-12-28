@@ -1,0 +1,27 @@
+name: Something fails · Algo falla
+description: Tell me what happened · Cuéntame qué pasó
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: You can write in English or Spanish · Puedes escribir en español o en inglés
+  - type: input
+    id: mando
+    attributes:
+      label: Controller · Mando
+      description: Brand, model and connection (cable, Bluetooth or receiver) · Marca, modelo y conexión (cable, Bluetooth o receptor)
+      placeholder: DualShock 4, Bluetooth
+    validations: {required: true}
+  - type: textarea
+    id: que
+    attributes:
+      label: What happened? · ¿Qué pasó?
+      description: What you did, what you expected and what happened · Qué hiciste, qué esperabas y qué salió
+    validations: {required: true}
+  - type: textarea
+    id: informe
+    attributes:
+      label: Report · Informe
+      description: "In the app: Settings → Copy report, and paste it here. It has no user name, PC name or serial numbers · En la app: Ajustes → Copiar informe, y pégalo aquí. No lleva tu usuario, el nombre del PC ni números de serie"
+      render: text
+    validations: {required: false}

@@ -1,0 +1,1243 @@
+# español ⇒ inglés. Ver idioma.py. Orden: como salen en el programa.
+Botones ⇒ Buttons
+Palancas ⇒ Sticks
+Gatillos ⇒ Triggers
+Vibración ⇒ Vibration
+Macros ⇒ Macros
+Capa Shift ⇒ Shift layer
+Mando como teclado ⇒ Keyboard mode
+Teclado ⇒ Keyboard
+Ratón ⇒ Mouse
+Movimiento ⇒ Motion
+Panel táctil ⇒ Touchpad
+pulsa A (el botón de abajo) ⇒ press A (the bottom button)
+pulsa B (el de la derecha) ⇒ press B (the one on the right)
+pulsa X (el de la izquierda) ⇒ press X (the one on the left)
+pulsa Y (el de arriba) ⇒ press Y (the top one)
+pulsa LB (arriba a la izquierda) ⇒ press LB (top left)
+pulsa RB (arriba a la derecha) ⇒ press RB (top right)
+aprieta LT (el gatillo izquierdo) ⇒ pull LT (the left trigger)
+aprieta RT (el gatillo derecho) ⇒ pull RT (the right trigger)
+Vista ⇒ View
+Back ⇒ Back
+pulsa Vista (Select) ⇒ press View (Select)
+Menú ⇒ Menu
+Start ⇒ Start
+pulsa Menú (Start) ⇒ press Menu (Start)
+Guía (Home) ⇒ Guide (Home)
+Guide ⇒ Guide
+pulsa Guía (Home) ⇒ press Guide (Home)
+pulsa el stick izquierdo hacia dentro ⇒ press the left stick in
+pulsa el stick derecho hacia dentro ⇒ press the right stick in
+Cruceta ⇒ D-pad
+Arriba ⇒ Up
+Abajo ⇒ Down
+Izq ⇒ Left
+Der ⇒ Right
+pulsa la cruceta hacia arriba ⇒ press up on the D-pad
+pulsa la cruceta hacia abajo ⇒ press down on the D-pad
+pulsa la cruceta a la izquierda ⇒ press left on the D-pad
+pulsa la cruceta a la derecha ⇒ press right on the D-pad
+Stick izquierdo ⇒ Left stick
+mueve el stick izquierdo a la DERECHA ⇒ move the left stick to the RIGHT
+mueve el stick izquierdo hacia ABAJO ⇒ move the left stick DOWN
+Stick derecho ⇒ Right stick
+mueve el stick derecho a la DERECHA ⇒ move the right stick to the RIGHT
+mueve el stick derecho hacia ABAJO ⇒ move the right stick DOWN
+Botones de más ⇒ Extra buttons
+pulsa otro botón que te quede, o «Saltar» ⇒ press any button you have left, or «Skip»
+Guía ⇒ Guide
+Stick izq. ⇒ L stick
+Stick der. ⇒ R stick
+Eso ya es {0}. Prueba con otro, o «Saltar». ⇒ That one is already {0}. Try another, or «Skip».
+la cruceta ⇒ the D-pad
+Detectado: {0}  ✓ ⇒ Detected: {0}  ✓
+Deja el mando quieto un momento… ⇒ Keep the controller still for a moment…
+Esperando… {0} en tu mando ⇒ Waiting… {0} on your controller
+no tiene ⇒ not present
+Botón {0} ⇒ Button {0}
+Botones {0} ⇒ Buttons {0}
+sin detectar ⇒ not detected
+Eje {0} ⇒ Axis {0}
+Se perdió la conexión de {0}. ⇒ Lost connection to {0}.
+Desconéctalo y vuelve a conectarlo. ⇒ Unplug it and plug it back in.
+Por cable · esperando… ⇒ Wired · waiting…
+Se recuperó {0} ⇒ {0} is back
+Ya puedes seguir jugando. ⇒ You can keep playing.
+Se quita solo en {0} s ⇒ Closes on its own in {0} s
+Vuelve a estar en la Ranura 1. ⇒ It's back in Slot 1.
+Borrar ⇒ Delete
+No hay programas abiertos con ventana. ⇒ There are no programs open with a window.
+Todas ⇒ All
+Las {0} ⇒ All {0}
+Elige el programa del juego ⇒ Choose the game's program
+Programas ⇒ Programs
+Aceptar ⇒ OK
+Cancelar ⇒ Cancel
+Continuar ⇒ Continue
+Sí ⇒ Yes
+Escribe un número entre {0} y {1}. ⇒ Enter a number between {0} and {1}.
+Al soltarla se queda muy lejos del centro, y cada vez en un sitio: la palanca está gastada. La calibración lo tapa, pero al empezar a moverla se nota un poco. ⇒ When released it stays far from the center, and in a different spot each time: the stick is worn. Calibration hides it, but you'll notice it slightly when you start moving it.
+Al soltarla no vuelve siempre al mismo punto (normal en muchos mandos): ya se tapa sola y suelta da 0. ⇒ When released it doesn't always return to the same point (normal on many controllers): this is already hidden and it reads 0 at rest.
+La palanca tiembla mucho estando suelta. Eso es del propio mando y no se puede quitar del todo. ⇒ The stick shakes a lot at rest. That comes from the controller itself and can't be removed completely.
+Faltan trozos del aro: da una vuelta más. ⇒ Parts of the ring are missing: go round once more.
+Ajustes y perfil «{0}» ⇒ Settings and profile «{0}»
+Ajustes y perfil ⇒ Settings and profile
+Leyendo los ajustes… ⇒ Reading settings…
+Mando conectado ⇒ Controller connected
+Conectando con el mando… ⇒ Connecting to the controller…
+Preparando el mando… ⇒ Preparing the controller…
+Pantalla lista ⇒ Screen ready
+Dibujando la pantalla… ⇒ Drawing the screen…
+Control D10 ⇒ Control D10
+Abriendo… ⇒ Opening…
+Normal ⇒ Normal
+No es un perfil de Control D10 ⇒ Not a Control D10 profile
+Perfil ⇒ Profile
+Ese mando ya tiene {0} perfiles: borra uno antes. ⇒ That controller already has {0} profiles: delete one first.
+Importado ⇒ Imported
+Clic izquierdo ⇒ Left click
+Clic derecho ⇒ Right click
+Clic central ⇒ Middle click
+Rueda arriba ⇒ Wheel up
+Rueda abajo ⇒ Wheel down
+Atrás ⇒ Back
+Adelante ⇒ Forward
+Share ⇒ Share
+Options ⇒ Options
+Panel ⇒ Panel
+Cruceta ↑ ⇒ D-pad ↑
+Cruceta ↓ ⇒ D-pad ↓
+Cruceta ← ⇒ D-pad ←
+Cruceta → ⇒ D-pad →
+Home ⇒ Home
+Micro ⇒ Mic
+Captura ⇒ Capture
+Fn izq. ⇒ Left Fn
+Fn der. ⇒ Right Fn
+Botón A ⇒ A button
+Botón B ⇒ B button
+Botón X ⇒ X button
+Botón Y ⇒ Y button
+Bumper LB ⇒ LB bumper
+Bumper RB ⇒ RB bumper
+Gatillo LT ⇒ LT trigger
+Gatillo RT ⇒ RT trigger
+Stick izq. (L3) ⇒ L stick (L3)
+Stick der. (R3) ⇒ R stick (R3)
+Botón Vista ⇒ View button
+Botón Menú ⇒ Menu button
+Botón Home ⇒ Home button
+Botón M ⇒ M button
+Trasero M1 ⇒ Back button M1
+Trasero M2 ⇒ Back button M2
+Trasero M3 ⇒ Back button M3
+Trasero M4 ⇒ Back button M4
+Botón Micro ⇒ Mic button
+Botón Captura ⇒ Capture button
+Botón Fn izq. ⇒ Left Fn button
+Botón Fn der. ⇒ Right Fn button
+Combo 1 ⇒ Combo 1
+Macro ⇒ Macro
+Sin función ⇒ No function
+Tecla {0} ⇒ {0} key
+Macro: {0} ⇒ Macro: {0}
+Baja ⇒ Low
+Media ⇒ Medium
+Alta ⇒ High
+Stick izq. ↑ ⇒ L stick ↑
+Stick izq. ↓ ⇒ L stick ↓
+Stick izq. ← ⇒ L stick ←
+Stick izq. → ⇒ L stick →
+Stick der. ↑ ⇒ R stick ↑
+Stick der. ↓ ⇒ R stick ↓
+Stick der. ← ⇒ R stick ←
+Stick der. → ⇒ R stick →
+Sin asignar ⇒ Not assigned
+Clic de la rueda ⇒ Wheel click
+Lateral X1 (atrás) ⇒ Side X1 (back)
+Lateral X2 (adelante) ⇒ Side X2 (forward)
+Sin botones ⇒ No buttons
+N.º de serie: {0} ⇒ Serial no.: {0}
+Sin n.º de serie · puerto USB {0} ⇒ No serial no. · USB port {0}
+Sin n.º de serie ⇒ No serial no.
+Bluetooth ⇒ Bluetooth
+Receptor USB ⇒ USB receiver
+●  Lo estás pulsando ⇒ ●  You're pressing it
+Cambiar nombre ⇒ Rename
+Nombre de fábrica: {0} ⇒ Factory name: {0}
+Sale en la tarjeta, el menú, la Ranura 1, Ajustes y Valores de fábrica. ⇒ It shows on the card, the menu, Slot 1, Settings and Factory defaults.
+↺ Volver al nombre de fábrica ⇒ ↺ Back to the factory name
+Guardar ⇒ Save
+¿Quitar «{0}»? ⇒ Remove «{0}»?
+Quitar y borrar ⇒ Remove and delete
+su perfil ⇒ its profile
+Se borra{0} {1} y toda su configuración. No se puede deshacer. ⇒ This deletes {1} and all its settings. It can't be undone.
+El soporte del mando sigue en la app: si lo vuelves a añadir, empezará de cero. ⇒ The app still supports the controller: if you add it again, it starts from scratch.
+Añadir un mando ⇒ Add a controller
+No hay ningún mando nuevo conectado. ⇒ There's no new controller connected.
+Conecta el mando por cable o Bluetooth. ⇒ Connect the controller by cable or Bluetooth.
+Cerrar ⇒ Close
+Añadir ⇒ Add
+Mandos conectados que aún no tienen tarjeta. Pulsa un botón en tu mando y su fila se iluminará: así sabes cuál es. ⇒ Connected controllers that don't have a card yet. Press a button on your controller and its row will light up, so you know which one it is.
+▼ {0} más con la rueda ⇒ ▼ {0} more with the wheel
+▲ Más arriba con la rueda ⇒ ▲ More above with the wheel
+El nombre se puede cambiar luego (clic derecho en la tarjeta). ⇒ You can change the name later (right-click the card).
+Conecta el mando por cable o Bluetooth y vuelve a pulsar. ⇒ Connect the controller by cable or Bluetooth and press again.
+Buscar otra vez ⇒ Search again
+¿Cuál es tu mando? ⇒ Which one is your controller?
+Pulsa cualquier botón en el mando que usas como «{0}». ⇒ Press any button on the controller you use as «{0}».
+Solo pasa con mandos sin número de serie y cuando hay dos iguales. ⇒ This only happens with controllers without a serial number, when there are two alike.
+Si es otro mando, pulsa «Ahora no» y añádelo con «+». ⇒ If it's another controller, press «Not now» and add it with «+».
+Ahora no ⇒ Not now
+Es este ⇒ It's this one
+Hay {0} «{1}» conectados y no tienen número de serie, así que la app no sabe cuál es cuál. ⇒ There are {0} «{1}» connected and they have no serial number, so the app can't tell which is which.
+Hay un receptor conectado y la app no sabe de cuál de tus mandos es. ¿Es el de «{0}»? ⇒ There's a receiver connected and the app doesn't know which of your controllers it belongs to. Is it the one for «{0}»?
+Hay un mando igual que «{0}» en otro puerto y no tiene número de serie: la app no sabe si es el mismo. ⇒ There's a controller just like «{0}» on another port and it has no serial number: the app can't tell if it's the same one.
+Vamos a conocer tu mando ⇒ Let's get to know your controller
+Si un botón no existe en tu mando, pulsa «Saltar». Puedes repetirlo cuando quieras desde Botones. ⇒ If your controller doesn't have a button, press «Skip». You can do this again any time from Buttons.
+Empezar ⇒ Start
+Recalibrar el giroscopio ⇒ Recalibrate the gyroscope
+Deja el mando quieto sobre la mesa. Así la mira no se mueve sola. ⇒ Leave the controller still on the table. That way the aim won't move on its own.
+Se hace solo cada vez que conectas el mando; esto es por si la mira se desvía. ⇒ This happens by itself every time you connect the controller; use this if the aim drifts.
+Midiendo… ⇒ Measuring…
+«{0}» no está en la lista de mandos conocidos. Para que cada botón haga lo que esperas, pulsa los botones que te vayamos pidiendo. Tardas unos 2 minutos. ⇒ «{0}» isn't in the list of known controllers. So that each button does what you expect, press the buttons as you're asked. It takes about 2 minutes.
+Haz clic en una tecla ⇒ Click a key
+F8 es la tecla de emergencia: siempre suelta todo. ⇒ F8 is the emergency key: it always releases everything.
+«Al juego» se ha apagado: necesita «El juego ve: PS4». ⇒ «To the game» was turned off: it needs «Game sees: PS4».
+Gamepad ⇒ Gamepad
+Perfil {0} ⇒ Profile {0}
+Quitando… ⇒ Removing…
+Teclado del PC ⇒ PC keyboard
+Ratón USB ⇒ USB mouse
+Ratón gaming (simulado) ⇒ Gaming mouse (simulated)
+Pasando… ⇒ Switching…
+No encuentro «{0}» conectado. ⇒ I can't find «{0}» connected.
+Añade un mando a la lista. ⇒ Add a controller to the list.
+Aplicando… ⇒ Applying…
+Cambiando de método… ⇒ Changing method…
+Xbox Series ⇒ Xbox Series
+Desconectado ⇒ Disconnected
+Conectado ⇒ Connected
+Abre la app con el acceso directo Control D10 para usar la Ranura 1. ⇒ Open the app with the Control D10 shortcut to use Slot 1.
+Falta HidHide. Instálalo en Drivers. ⇒ HidHide is missing. Install it in Drivers.
+Falta ViGEmBus. Instálalo en Drivers. ⇒ ViGEmBus is missing. Install it in Drivers.
+Reinicia Windows para terminar de instalar HidHide. ⇒ Restart Windows to finish installing HidHide.
+Desconecta el mando y vuelve a conectarlo una vez para terminar de preparar HidHide. ⇒ Unplug the controller and plug it back in once to finish setting up HidHide.
+Si un juego ya estaba abierto, ciérralo y ábrelo otra vez (o pulsa Reconectar). ⇒ If a game was already open, close it and open it again (or press Reconnect).
+El mando no manda todos los botones. Apágalo y vuelve a encenderlo. ⇒ The controller isn't sending all its buttons. Turn it off and on again.
+No puedes usar esta opción ahora: el canal está dormido. Desconecta y conecta el mando. ⇒ You can't use this option now: the channel is asleep. Unplug the controller and plug it back in.
+Cierra el programa de HidHide y pulsa Quitar otra vez. ⇒ Close the HidHide program and press Remove again.
+Sin el permiso de Windows el Xbox no se puede esconder del todo (el navegador y algunos juegos lo verían). No se aplicó. ⇒ Without Windows' permission the Xbox can't be fully hidden (the browser and some games would see it). It wasn't applied.
+El navegador y algunos juegos no verán el Xbox hasta que reinicies el PC o vuelvas a abrir Control D10. ⇒ The browser and some games won't see the Xbox until you restart the PC or open Control D10 again.
+Si un juego ya estaba abierto, ciérralo y ábrelo otra vez. ⇒ If a game was already open, close it and open it again.
+No encuentro el {0} conectado. ⇒ I can't find the {0} connected.
+Ninguno elegido ⇒ None chosen
+Devolviendo el Xbox… ⇒ Giving the Xbox back…
+No se pudo esconder el mando: {0} ⇒ Couldn't hide the controller: {0}
+Cancelado: no se dio el permiso de Windows. ⇒ Cancelled: Windows' permission wasn't given.
+No se pudo reconectar. {0} ⇒ Couldn't reconnect. {0}
+Reconectando… ⇒ Reconnecting…
+Teclado en la Ranura 1 (sin ratón elegido). F8 suelta todo. ⇒ Keyboard in Slot 1 (no mouse chosen). F8 releases everything.
+Xbox ⇒ Xbox
+Algo falló: {0} ⇒ Something went wrong: {0}
+Abrir aplicación ⇒ Open app
+Salir ⇒ Exit
+Mando genérico ⇒ Generic controller
+a tu gusto ⇒ custom
+Mando ⇒ Controller
+Mando {0} ⇒ {0} controller
+botones traseros {0} ⇒ back buttons {0}
+el panel táctil ⇒ the touchpad
+el botón {0} ⇒ the {0} button
+Nada ⇒ None
+Bajo ⇒ Low
+Medio ⇒ Medium
+Alto ⇒ High
+Máximo ⇒ Maximum
+Piezas en relieve que se hunden al elegirlas. ⇒ Raised pieces that sink in when you pick them.
+Plano, con líneas finas y subrayados. ⇒ Flat, with thin lines and underlines.
+Azul con rejilla, ámbar y cian. ⇒ Blue with a grid, amber and cyan.
+Perfil de Control D10 ⇒ Control D10 profile
+Exportar perfil ⇒ Export profile
+No se pudo guardar: {0} ⇒ Couldn't save: {0}
+Perfil «{0}» exportado a {1}. ⇒ Profile «{0}» exported to {1}.
+Ajustes ⇒ Settings
+El aspecto de la app. ⇒ How the app looks.
++ Añadir mando ⇒ + Add controller
+El aspecto de la app y la configuración de cada mando. ⇒ How the app looks, and the settings of each controller.
+Aspecto ⇒ Look
+Tema ⇒ Theme
+Modo ⇒ Mode
+Oscuro ⇒ Dark
+Claro ⇒ Light
+La luna de arriba también cambia entre oscuro y claro. ⇒ The moon at the top also switches between dark and light.
+Ventana ⇒ Window
+Pantalla completa ⇒ Full screen
+También con la tecla F11. ⇒ Also with the F11 key.
+Idioma / Language ⇒ Idioma / Language
+¿Algo falla? ⇒ Something wrong?
+Copiar informe ⇒ Copy report
+Versión {0} ⇒ Version {0}
+Todo esto se guarda solo y vale para todos los perfiles y todos los mandos. ⇒ All of this is saved automatically and applies to every profile and controller.
+Informe copiado: pégalo donde cuentes el fallo. No lleva datos personales. ⇒ Report copied: paste it where you describe the problem. It has no personal data.
+Copiar configuración a otro mando ⇒ Copy settings to another controller
+Cada mando tiene sus perfiles. Aquí copias uno de un mando a otro; el original no cambia. ⇒ Each controller has its own profiles. Copy one to another controller here; the original doesn't change.
+{0} · perfil nuevo ⇒ {0} · new profile
+Copiar ⇒ Copy
+Se crea una copia del perfil en el mismo mando. ⇒ A copy of the profile is created on the same controller.
+Mismo modelo: se copia todo tal cual. ⇒ Same model: everything is copied as is.
+Lo que el {0} no tiene ({1}) no se copia. Lo demás pasa tal cual. ⇒ What the {0} doesn't have ({1}) isn't copied. Everything else is copied as is.
+Todo pasa tal cual. ⇒ Everything is copied as is.
+Exportar e importar ⇒ Export and import
+Guarda el perfil activo del {0} en un archivo, o carga uno. ⇒ Save the {0}'s active profile to a file, or load one.
+Exportar… ⇒ Export…
+Importar… ⇒ Import…
+Botones A, B, X, Y del {0} ⇒ A, B, X, Y buttons of the {0}
+Nintendo los tiene cambiados de sitio respecto a Xbox. Elige qué recibe el juego. ⇒ Nintendo places them differently from Xbox. Choose what the game receives.
+Como Xbox 360 ⇒ Like Xbox 360
+Cada botón según su sitio ⇒ Each button by its position
+Como Switch Pro ⇒ Like Switch Pro
+Cada botón según su letra ⇒ Each button by its letter
+Elegido ⇒ Chosen
+Cada botón hace lo de su sitio, como en un Xbox. ⇒ Each button does what its position means, like on an Xbox.
+Cada botón hace lo de su letra. ⇒ Each button does what its letter says.
+Cambiar de perfil con el mando ⇒ Switch profile with the controller
+Mantén ⇒ Hold
+Activa primero «Cambiar de perfil con el mando». ⇒ First turn on «Switch profile with the controller».
+perfil anterior  · ⇒ previous profile  ·
+perfil siguiente ⇒ next profile
+Mientras mantienes {0}, el juego no lo recibe. Si lo sueltas sin pulsar LB ni RB, {1} se manda normal. Funciona con el juego delante. ⇒ While you hold {0}, the game doesn't receive it. If you release it without pressing LB or RB, {1} is sent as normal. Works while the game is in front.
+Vibración corta al cambiar ⇒ Short vibration when switching
+Listo: mantén el botón elegido y pulsa LB o RB para cambiar de perfil. ⇒ Done: hold the chosen button and press LB or RB to switch profile.
+Copiado al {0} como «{1}». ⇒ Copied to {0} as «{1}».
+Importar un perfil al {0} ⇒ Import a profile to {0}
+Importado al {0} como «{1}». ⇒ Imported to {0} as «{1}».
+por defecto ⇒ default
+Valores de fábrica ⇒ Factory defaults
+{0}. Pregunta antes. ⇒ {0}. Asks first.
+Solo el perfil «{0}» del {1} ⇒ Profile «{0}» of {1}
+Del {0} ⇒ {0}
+Botones, palancas, gatillos, vibración y capa Shift como venían. No toca las macros ni PS4 / Xbox. ⇒ Buttons, sticks, triggers, vibration and Shift layer as they came. Macros and PS4 / Xbox aren't touched.
+Valores de fábrica del {0} ⇒ Reset {0} to defaults
+Todas las teclas sin configurar y la función desactivada. ⇒ All keys unassigned and the feature turned off.
+Valores de fábrica de Mando como teclado ⇒ Reset Keyboard mode to defaults
+Teclado y ratón → mando ⇒ Keyboard & mouse → controller
+Teclado y ratón sin asignaciones. Velocidad, umbral… a su valor normal. ⇒ Keyboard and mouse unassigned. Speed, threshold… back to normal.
+Valores de fábrica de Teclado y ratón ⇒ Reset Keyboard & mouse to defaults
+¿Botones dobles en un juego de Steam? Desactiva Steam Input para este juego: Propiedades → Mando. ⇒ Double presses in a Steam game? Turn off Steam Input: Properties → Controller.
+Con el mando en modo normal los perfiles no se pueden cambiar. Pulsa «Aplicar a Ranura 1». ⇒ Profiles can't be changed while the controller is in normal mode. Press «Apply to Slot 1».
+¿Poner el {0} de fábrica en el perfil «{1}»?\n\nBotones, palancas, gatillos, vibración y capa Shift vuelven a como venían (la capa Shift, apagada). Las macros y PS4 / Xbox no se tocan. ⇒ Reset {0} to factory defaults in profile «{1}»?\n\nButtons, sticks, triggers, vibration and Shift layer go back to how they came (Shift layer off). Macros and PS4 / Xbox aren't touched.
+{0} de fábrica en el perfil «{1}». ⇒ {0} reset to defaults in profile «{1}».
+¿Dejar «Mando como teclado» sin configurar en el perfil «{0}»?\n\nSe borran sus teclas y se desactiva. El botón «Valores predeterminados» de esa pantalla sigue ahí. ⇒ Leave «Keyboard mode» unassigned in profile «{0}»?\n\nIts keys are deleted and it's turned off. The «Default values» button on that screen is still there.
+Mando como teclado de fábrica en el perfil «{0}». ⇒ Keyboard mode reset to defaults in profile «{0}».
+¿Dejar Teclado y Ratón sin configurar en el perfil «{0}»?\n\nSe borran sus asignaciones; la velocidad, el umbral y lo demás vuelven a su valor normal. ⇒ Leave Keyboard and Mouse unassigned in profile «{0}»?\n\nTheir assignments are deleted; speed, threshold and the rest go back to normal.
+Teclado y ratón de fábrica en el perfil «{0}». ⇒ Keyboard and mouse reset to defaults in profile «{0}».
+Gatillo izquierdo (LT) ⇒ Left trigger (LT)
+Gatillo derecho (RT) ⇒ Right trigger (RT)
+Preparando el dibujo del mando… ⇒ Preparing the controller drawing…
+Conecta el mando para empezar. ⇒ Connect the controller to begin.
+Pulsa en tu mando lo que te pide la app. {0} de {1} hechos. ⇒ Press on your controller what the app asks for. {0} of {1} done.
+Terminado. Una pieza no se detectó: tócala en el dibujo para arreglarla a mano. ⇒ Finished. One part wasn't detected: tap it on the drawing to fix it by hand.
+Terminado. {0} piezas no se detectaron: tócalas en el dibujo para arreglarlas a mano. ⇒ Finished. {0} parts weren't detected: tap them on the drawing to fix them by hand.
+Terminado: {0} piezas{1}. Ya puedes guardar. ⇒ Finished: {0} parts{1}. You can save now.
+, {0} que tu mando no tiene ⇒ , {0} your controller doesn't have
+Conocer tu mando ⇒ Get to know your controller
+Mando desconectado. Lo hecho está guardado: conéctalo y sigue por donde iba. ⇒ Controller disconnected. What you've done is saved: connect it and carry on where you were.
+Pulsado: {0}  ({1}) ⇒ Pressed: {0}  ({1})
+Pulsa cualquier botón para comprobar. ⇒ Press any button to check.
+Salir y guardar ⇒ Save and exit
+← Atrás ⇒ ← Back
+Saltar ⇒ Skip
+Lo que falta ⇒ What's left
+Puedes tocar uno para repetirlo. ⇒ You can tap one to repeat it.
+Casi listo ⇒ Almost done
+¡Listo! ⇒ Done!
+Toca en el dibujo lo que salga en ámbar y dinos qué es. Pulsa cualquier botón para comprobar. ⇒ Tap whatever shows in amber on the drawing and tell us what it is. Press any button to check.
+Todo asignado. Pulsa cualquier botón para comprobarlo. ⇒ Everything assigned. Press any button to check it.
+Repetir todo ⇒ Repeat all
+Guardar · falta {0} ⇒ Save · {0} left
+Toca en el dibujo lo que sale en ámbar. ⇒ Tap what shows in amber on the drawing.
+Mi mando no lo tiene ⇒ My controller doesn't have it
+Apriétalo ahora en tu mando… ⇒ Pull it now on your controller…
+Púlsalo ahora en tu mando… ⇒ Press it now on your controller…
+Escuchando el mando… ⇒ Listening to the controller…
+…o elige qué es: ⇒ …or choose what it is:
+sin usar ⇒ unused
+¿Empezar otra vez desde el principio?\n\nSe olvida lo que has dicho hasta ahora. ⇒ Start again from the beginning?\n\nWhat you've told us so far will be forgotten.
+Guardado. Tu mando ya funciona como uno normal. ⇒ Saved. Your controller now works like a normal one.
+Guardado lo hecho. Sigue cuando quieras: clic derecho en su tarjeta. ⇒ Progress saved. Continue whenever you like: right-click its card.
+Combos ⇒ Combos
+El {0} no tiene botones traseros. ⇒ The {0} has no back buttons.
+Botones traseros ⇒ Back buttons
+Asígnales un botón, ⇒ Assign them a button,
+una tecla o una macro. ⇒ a key or a macro.
+Toca un botón del dibujo, o púlsalo en el mando, para cambiar lo que hace. ⇒ Tap a button on the drawing, or press it on the controller, to change what it does.
+Frente ⇒ Front
+Cambiada ⇒ Changed
+Botón Shift ⇒ Shift button
+Turbo del mando ⇒ Controller turbo
+Clic ⇒ Click
+Combos  {0} ⇒ Combos  {0}
+Repetir el asistente… ⇒ Repeat the guide…
+Conocer mi mando… ⇒ Learn my controller…
+Este mando tiene botones que no están en el dibujo normal: salen como M1, M2, M3… ⇒ This controller has buttons that aren't on the normal drawing: they appear as M1, M2, M3…
+Este mando no tiene botones de más. Si los tuviera, saldrían como M1, M2, M3… ⇒ This controller has no extra buttons. If it did, they'd appear as M1, M2, M3…
+No lo tiene ⇒ Doesn't have it
+Ahora hace: {0} ⇒ Now does: {0}
+Este es el botón Shift: mientras lo {0}, los demás botones hacen lo de la Capa Shift. Se cambia en la sección «Capa Shift». ⇒ This is the Shift button: while you {0} it, the other buttons do what the Shift layer says. Change it in the «Shift layer» section.
+Ir a Capa Shift ⇒ Go to Shift layer
+El botón M lo usa el propio mando (turbo de fábrica) y no llega al PC, así que no se puede cambiar desde aquí. ⇒ The M button is used by the controller itself (factory turbo) and never reaches the PC, so it can't be changed here.
+Asignar a ⇒ Assign to
+Turbo ⇒ Turbo
+Repite la pulsación mientras lo mantienes ⇒ Repeats the press while you hold it
+Pulsar para mantener ⇒ Press to hold
+Una pulsación lo deja pulsado; otra lo suelta ⇒ One press holds it; another releases it
+MÁS FORMAS DE PULSARLO ⇒ MORE WAYS TO PRESS IT
+Doble pulsación ⇒ Double press
+Dos toques rápidos ⇒ Two quick taps
+Pulsación larga ⇒ Long press
+Mantenerlo un rato ⇒ Hold it for a while
+Al soltar ⇒ On release
+Justo cuando lo sueltas ⇒ Right when you let go
+Solo 4 direcciones ⇒ 4 directions only
+Bloquea las diagonales de la cruceta ⇒ Blocks the D-pad diagonals
+Si pulsas dos, gana ⇒ If you press two, wins
+La última ⇒ The last
+La primera ⇒ The first
+Activa primero «Solo 4 direcciones». ⇒ First turn on «4 directions only».
+Varios botones a la vez hacen otra cosa ⇒ Several buttons at once do something else
+Tus combos ⇒ Your combos
+Aún no tienes combos ⇒ You have no combos yet
++  Nuevo combo ⇒ +  New combo
+Cuando pulsas a la vez (2 o 3 botones) ⇒ When you press together (2 or 3 buttons)
+Quitar ⇒ Remove
+Elige al menos 2 botones para que funcione. ⇒ Choose at least 2 buttons for it to work.
+Elige arriba qué hace el combo. ⇒ Choose above what the combo does.
+{0}: esos botones esperan 40 ms antes de hacer lo suyo, por si pulsas el combo. Los demás no esperan nada. ⇒ {0}: those buttons wait 40 ms before doing their thing, in case you press the combo. The others don't wait at all.
+Como mucho {0} combos. ⇒ {0} combos at most.
+Otro combo usa los mismos botones: solo funcionará uno de los dos. ⇒ Another combo uses the same buttons: only one of the two will work.
+Pulsación normal: {0} (arriba). Cada forma puede hacer otra cosa. ⇒ Normal press: {0} (above). Each way can do something else.
+Cuánto es «un rato» ⇒ How long is «a while»
+Elige primero qué hace la pulsación larga. ⇒ First choose what the long press does.
+Velocidad del turbo ⇒ Turbo speed
+Activa primero el Turbo. ⇒ First turn on Turbo.
+Más… ⇒ More…
+Hasta 3 a la vez ⇒ Up to 3 at once
+Las macros se crean en la sección «Macros». ⇒ Macros are created in the «Macros» section.
+Elige una tecla ⇒ Choose a key
+Ya está en la combinación. ⇒ It's already in the combination.
+Palanca izquierda ⇒ Left stick
+Palanca derecha ⇒ Right stick
+Gatillo izquierdo ⇒ Left trigger
+Gatillo derecho ⇒ Right trigger
+Centro ⇒ Center
+Vueltas ⇒ Circles
+Soltar ⇒ Release
+Revisar ⇒ Review
+Reposo ⇒ Rest
+arriba a la derecha ⇒ up and right
+la derecha ⇒ right
+abajo a la derecha ⇒ down and right
+abajo a la izquierda ⇒ down and left
+la izquierda ⇒ left
+arriba a la izquierda ⇒ up and left
+a la derecha ⇒ to the right
+a la izquierda ⇒ to the left
+¿Qué quieres calibrar? ⇒ What do you want to calibrate?
+Elige una pieza. Tardas menos de un minuto y puedes\nborrar la calibración cuando quieras. ⇒ Choose a part. It takes less than a minute and you can\ndelete the calibration whenever you like.
+Borrar calibraciones ⇒ Delete calibrations
+Calibrado ⇒ Calibrated
+Sin calibrar ⇒ Not calibrated
+Calibrada ⇒ Calibrated
+Conecta el mando para calibrarlo. ⇒ Connect the controller to calibrate it.
+¿Qué calibraciones del {0} quieres borrar?\n\nLas que borres vuelven a funcionar como de fábrica. Puedes calibrarlas otra vez cuando quieras. ⇒ Which calibrations of {0} do you want to delete?\n\nThe ones you delete go back to factory behavior. You can calibrate them again any time.
+Calibración borrada: {0}. ⇒ Calibration deleted: {0}.
+{0} calibraciones borradas. ⇒ {0} calibrations deleted.
+Suelta la palanca ⇒ Let go of the stick
+No toques la palanca {0}. Se está midiendo dónde se queda\nella sola. ⇒ Don't touch the {0} stick. We're measuring where it rests\non its own.
+Se ha movido: empieza otra vez sin tocarla. ⇒ It moved: start again without touching it.
+Muy bien. Suéltala del todo para seguir:\ndespués toca girar al revés del reloj. ⇒ Very good. Let go of it completely to continue:\nnext you'll turn it counterclockwise.
+Suéltala para seguir ⇒ Let go to continue
+Una vuelta más ⇒ One more circle
+Falta{0} {1} trozo{2} del aro. Da otra vuelta por el borde,\nen el sentido que quieras. ⇒ {1} part{2} of the ring missing. Go round the edge again,\nin either direction.
+Gira hacia la derecha ⇒ Turn to the right
+Mueve la palanca en el sentido del reloj, siempre pegada al borde.\nCopia la bolita. ⇒ Move the stick clockwise, always against the edge.\nFollow the ball.
+Ahora hacia la izquierda ⇒ Now to the left
+Al revés del reloj, siempre pegada al borde.\nCopia la bolita. ⇒ Counterclockwise, always against the edge.\nFollow the ball.
+Muy bien. Suéltala del todo para el último paso:\nllevarla a fondo hacia 8 lados y soltarla. ⇒ Very good. Let go of it completely for the last step:\npush it all the way in 8 directions and release.
+Lleva y suelta ⇒ Push and release
+Lleva la palanca a fondo hacia {0} y suéltala de golpe.\nSe mide dónde vuelve ella sola. ⇒ Push the stick all the way {0} and let go at once.\nWe measure where it returns on its own.
+Ahora suéltala ⇒ Now let go
+Suéltala del todo y no la toques un momento. ⇒ Let go completely and don't touch it for a moment.
+Dirección {0} de {1} ⇒ Direction {0} of {1}
+Vuelta extra ⇒ Extra circle
+Vuelta {0} de {1} ⇒ Circle {0} of {1}
+tu fondo ⇒ your limit
+Suelta el gatillo ⇒ Let go of the trigger
+No toques el gatillo {0}. Se está midiendo cuánto marca suelto. ⇒ Don't touch the {0} trigger. We're measuring what it reads at rest.
+Se ha movido: empieza otra vez sin tocarlo. ⇒ It moved: start again without touching it.
+Aprieta a fondo y suelta ⇒ Pull all the way and release
+Aprieta el gatillo {0} todo lo que puedas y suéltalo del todo.\nSolo {1} veces. ⇒ Pull the {0} trigger as far as you can and release it completely.\nOnly {1} times.
+Esas rondas no llegaron al fondo: apriétalo más fuerte. ⇒ Those rounds didn't reach the end: pull harder.
+Ronda {0} de {1} · la bola se pone verde cuando llegas a tu fondo y sueltas. ⇒ Round {0} of {1} · the ball turns green when you reach your limit and release.
+{0} · resultado ⇒ {0} · result
+Compara y prueba. No se guarda nada hasta que pulses Guardar. ⇒ Compare and try it. Nothing is saved until you press Save.
+Centro movido ⇒ Center off
+Centro en su sitio ⇒ Center in place
+Centro en su sitio y círculo completo al 100 %. ⇒ Center in place and full circle at 100 %.
+Centro sin corregir y círculo completo al 100 %. ⇒ Center not corrected and full circle at 100 %.
+Casi no se desvía: da igual que esté encendido o apagado. ⇒ It barely drifts: it makes no difference whether this is on or off.
+Se desviaba {0} % {1}, pero no siempre igual: se tapa con una zona muerta justa de {2} %. ⇒ It drifted {0} % {1}, but not always the same: it's hidden with a tight {2} % deadzone.
+Se desviaba {0} % {1}. Es un desvío fijo: se corrige exacto. ⇒ It drifted {0} % {1}. It's a fixed drift: it's corrected exactly.
+Corregir drift ⇒ Correct drift
+Llegaba al ⇒ Used to reach
+Ahora llega al ⇒ Now reaches
+Suelto marcaba {0} % → ahora 0 %. ⇒ At rest it read {0} % → now 0 %.
+Llega al 100 % y suelto da 0 %. ⇒ Reaches 100 % and reads 0 % at rest.
+Prueba en vivo ⇒ Live test
+Lo que recibirá el juego. ⇒ What the game will receive.
+Alcance ⇒ Range
+Suelto ⇒ At rest
+Repetir ⇒ Repeat
+No guardar ⇒ Don't save
+No se ha cambiado nada. ⇒ Nothing has been changed.
+Ratón{0} ⇒ Mouse{0}
+En el programa elegido, el mando entero hace de teclado y ratón. ⇒ In the chosen program, the whole controller acts as keyboard and mouse.
+Activado ⇒ Turned on
+Dónde funciona ⇒ Where it works
+Todo el equipo ⇒ Whole PC
+Guardados: ⇒ Saved:
++ Añadir… ⇒ + Add…
+Fuera de ese programa el mando vuelve ⇒ Outside that program the controller goes back
+a ser un mando normal, con su perfil. ⇒ to being a normal one, with its profile.
+Con «Todo el equipo» sirve para ⇒ With «Whole PC» you can control
+manejar vídeos o series a distancia. ⇒ videos or shows from a distance.
+Ratón y teclas ⇒ Mouse and keys
+Ajustes del modo teclado. ⇒ Settings for keyboard mode.
+Mantener clic derecho ⇒ Hold right click
+Solo cuando funciona en un programa ⇒ Only when it works in a program
+Asignar teclas… ⇒ Assign keys…
+Valores predeterminados ⇒ Default values
+Toca un botón del dibujo para cambiar su tecla. F8 suelta todas las teclas si algo se queda pulsado. ⇒ Tap a button on the drawing to change its key. F8 releases every key if something gets stuck.
+Velocidad del ratón ⇒ Mouse speed
+Stick izquierdo → WASD desde ⇒ Left stick → WASD from
+El botón M lo usa el propio mando y no llega al PC. ⇒ The M button is used by the controller itself and never reaches the PC.
+Elige antes un programa: con «Todo el equipo» no se mantiene el clic. ⇒ Choose a program first: with «Whole PC» the click isn't held.
+Escribir el nombre del programa… ⇒ Type the program's name…
+Programa ⇒ Program
+¿Volver a tus teclas de siempre (Espacio, clic izquierdo, F, Q, 1–4…)? ⇒ Go back to your usual keys (Space, left click, F, Q, 1–4…)?
+Lo que necesita la app para la Ranura 1. Viene incluido: no se descarga nada. ⇒ What the app needs for Slot 1. It's included: nothing is downloaded.
+Esconde el mando real a los juegos. ⇒ Hides the real controller from games.
+Crea el mando virtual (PS4 o Xbox 360). ⇒ Creates the virtual controller (PS4 or Xbox 360).
+Hace que los juegos no vean tu mando de verdad mientras la app lo usa. Si no, el juego vería dos mandos y cada botón contaría dos veces. ⇒ Keeps games from seeing your real controller while the app is using it. Otherwise the game would see two controllers and every button would count twice.
+Es el «mando de mentira» por el que la app manda al juego tus botones ya cambiados (perfiles, macros, Shift…). ⇒ It's the «pretend controller» the app uses to send the game your changed buttons (profiles, macros, Shift…).
+Instalando… ⇒ Installing…
+No se pudo comprobar ⇒ Couldn't check
+Reinicia Windows para terminar ⇒ Restart Windows to finish
+Instalado ⇒ Installed
+Instalado · versión {0} ⇒ Installed · version {0}
+Instalado · desconecta y conecta el mando una vez ⇒ Installed · unplug and plug in the controller once
+Falta ⇒ Missing
+Instalar ⇒ Install
+Volver a comprobar ⇒ Check again
+No se pudo comprobar qué hay instalado. Puedes instalarlos igualmente. ⇒ Couldn't check what's installed. You can install them anyway.
+Instalar lo que falta ⇒ Install what's missing
+Windows pedirá permiso una vez. No hace falta Internet. ⇒ Windows will ask for permission once. No Internet needed.
+Todo listo: ya puedes usar «Aplicar a Ranura 1». ⇒ All set: you can now use «Apply to Slot 1».
+Qué es cada uno ⇒ What each one is
+Se instalan una vez y valen para todos los mandos. ⇒ They're installed once and work for every controller.
+La app nunca los desinstala: otros programas, como DS4Windows, también pueden usarlos. ⇒ The app never uninstalls them: other programs, like DS4Windows, may use them too.
+Izquierdo · LT ⇒ Left · LT
+Derecho · RT ⇒ Right · RT
+Lineal ⇒ Linear
+Cóncava ⇒ Concave
+En S ⇒ S-curve
+Personalizada ⇒ Custom
+Todo el recorrido ⇒ Full travel
+Rápido · fijo ⇒ Rapid · fixed
+Dispara al pasar un punto ⇒ Fires when it passes a point
+Rápido · adaptativo ⇒ Rapid · adaptive
+Se suelta al aflojar un poco ⇒ Releases when you ease off a little
+Lenta ⇒ Slow
+Rápida ⇒ Fast
+Empieza a contar en ⇒ Starts counting at
+Llega al máximo en ⇒ Reaches maximum at
+Zona antimuerta ⇒ Anti-deadzone
+Punto de disparo (rápido · fijo) ⇒ Trigger point (rapid · fixed)
+Rapidez del adaptativo ⇒ Adaptive speed
+Dónde empieza y acaba el recorrido, la curva y el disparo rápido. ⇒ Where the travel starts and ends, the curve and rapid fire.
+En vivo ⇒ Live
+Curva de respuesta ⇒ Response curve
+Sin zona muerta ⇒ No deadzone
+Como botón ⇒ As a button
+Tipo de curva ⇒ Curve type
+Modo de disparo ⇒ Firing mode
+Gatillo {0} ⇒ {0} trigger
+Los cambios se notan al momento. ⇒ Changes apply right away.
+El {0} no tiene vibración en los gatillos. ⇒ The {0} has no vibration in the triggers.
+MÁS AJUSTES ⇒ MORE SETTINGS
+Media pulsación hace ⇒ Half press does
+A fondo hace ⇒ Full press does
+Todo o nada, sin recorrido ⇒ All or nothing, no travel
+Dos etapas ⇒ Two stages
+Media pulsación hace una cosa; a fondo, otra ⇒ Half press does one thing; full press, another
+Activa primero «Dos etapas». ⇒ First turn on «Two stages».
+A fondo, sin soltar la media ⇒ Full press keeps the half press
+Manda las dos a la vez (p. ej. LT + RB) ⇒ Sends both at once (e.g. LT + RB)
+La 2.ª etapa empieza en ⇒ 2nd stage starts at
+El punto de disparo solo cuenta en «Rápido · fijo». ⇒ The trigger point only matters in «Rapid · fixed».
+La rapidez solo cuenta en «Rápido · adaptativo». ⇒ The speed only matters in «Rapid · adaptive».
+La curva solo cuenta con el disparo «Normal». ⇒ The curve only matters with «Normal» firing.
+{0} de 255 · dedo al {1} % ⇒ {0} of 255 · finger at {1} %
+Media: {0} ⇒ Half: {0}
+Disparando ⇒ Firing
+Vibración y luz ⇒ Vibration and light
+Cuánto vibra cada motor y de qué color se enciende la barra de luz. ⇒ How much each motor vibrates and the color of the light bar.
+Apagado ⇒ Off
+{0} · nivel {1} ⇒ {0} · level {1}
+Por defecto: nivel 3 ⇒ Default: level 3
+Vibración activada ⇒ Vibration on
+Probar izq. ⇒ Test left
+Probar der. ⇒ Test right
+Los dos ⇒ Both
+Intensidad general ⇒ Overall strength
+La vibración está apagada. ⇒ Vibration is off.
+Barra de luz ⇒ Light bar
+La luz del mando. Cada perfil puede tener su color. ⇒ The controller's light. Each profile can have its own color.
+Por perfil ⇒ By profile
+Batería ⇒ Battery
+Apagada ⇒ Off
+Verde con carga, ámbar a medias, rojo cuando queda poca. Mientras carga, la luz respira. ⇒ Green when charged, amber halfway, red when low. While charging, the light breathes.
+Parpadear con batería baja ⇒ Blink when battery is low
+Por debajo del {0} % ⇒ Below {0} %
+Color del perfil «{0}» ⇒ Color of profile «{0}»
+Color de la barra de luz ⇒ Light bar color
+Brillo ⇒ Brightness
+Barra de luz · {0} ⇒ Light bar · {0}
+batería ⇒ battery
+El mando aún no lo ha dicho. ⇒ The controller hasn't said yet.
+Conecta el mando para verla. ⇒ Connect the controller to see it.
+por cable ⇒ by cable
+por Bluetooth ⇒ by Bluetooth
+con receptor ⇒ with receiver
+Una pulsación = una vez ⇒ One press = once
+Mientras lo mantienes ⇒ While you hold it
+En bucle hasta pulsar otra vez ⇒ Loop until pressed again
+Una serie de pulsaciones que el mando hace solo al pulsar un botón. ⇒ A series of presses the controller does by itself when you press a button.
+Borrar macro ⇒ Delete macro
+{0} · {1} paso{2}{3} ⇒ {0} · {1} step{2}{3}
++ Nueva macro ⇒ + New macro
+Compartir ⇒ Share
+Copiar como texto ⇒ Copy as text
+Pegar macro ⇒ Paste macro
+No hay macros en este perfil. ⇒ There are no macros in this profile.
+Grabando… {0} paso{1} ⇒ Recording… {0} step{1}
+Borrar todo ⇒ Delete all
+Línea de tiempo ⇒ Timeline
+Botón ⇒ Button
+Pulsado ⇒ Pressed
+Espera después ⇒ Wait after
++ Añadir paso ⇒ + Add step
+{0} de {1} pasos · dura {2} ⇒ {0} of {1} steps · lasts {2}
+Ajustes de la macro ⇒ Macro settings
+Nombre ⇒ Name
+Cambiar ⇒ Change
+Se lanza con ⇒ Launched with
+Ningún botón todavía ⇒ No button yet
+Cómo se lanza ⇒ How it launches
+el botón ⇒ the button
+Parar al soltar ⇒ Stop on release
+Corta la macro si sueltas {0} ⇒ Cuts the macro if you release {0}
+Repetir cada (solo en bucle) ⇒ Repeat every (loop only)
+Solo cuenta con «En bucle hasta pulsar otra vez». ⇒ Only matters with «Loop until pressed again».
+Para la grabación primero. ⇒ Stop the recording first.
+Caben {0} macros por perfil. ⇒ Up to {0} macros per profile.
+Combo {0} ⇒ Combo {0}
+Nombre de la macro ⇒ Macro name
+Escribe el nombre: ⇒ Type the name:
+Ya hay una macro llamada «{0}». ⇒ There's already a macro called «{0}».
+¿Borrar la macro «{0}»? Los botones que la lanzan se quedan como venían de fábrica. ⇒ Delete the macro «{0}»? The buttons that launch it go back to how they came.
+Sin botón ⇒ No button
+{0} lanza ahora «{1}». ⇒ {0} now launches «{1}».
+Escribir… ⇒ Type…
+Tiempo ⇒ Time
+Milisegundos ({0}): ⇒ Milliseconds ({0}):
+cuánto se mantiene pulsado ⇒ how long it's held
+espera antes del siguiente paso ⇒ wait before the next step
+La macro necesita al menos un paso. ⇒ The macro needs at least one step.
+Caben {0} pasos por macro. ⇒ Up to {0} steps per macro.
+¿Quitar todos los pasos de esta macro? ⇒ Remove all the steps of this macro?
+No hay ningún mando conectado. ⇒ There's no controller connected.
+Grabando: pulsa los botones en el mando y luego «Parar». ⇒ Recording: press the buttons on the controller and then «Stop».
+No se grabó nada; la macro sigue como estaba. ⇒ Nothing was recorded; the macro is unchanged.
+Grabados {0} pasos. ⇒ {0} steps recorded.
+«{0}» copiada. Pégala en otro perfil o envíala como texto. ⇒ «{0}» copied. Paste it in another profile or send it as text.
+En el portapapeles no hay ninguna macro copiada. ⇒ There's no copied macro on the clipboard.
+Macro «{0}» pegada. ⇒ Macro «{0}» pasted.
+Mueve el ratón ⇒ Moves the mouse
+Como palanca ⇒ As a stick
+Volante ⇒ Steering wheel
+Al juego ⇒ To the game
+El giroscopio no hace nada. Elige arriba para qué quieres usarlo. ⇒ The gyroscope does nothing. Choose above what you want to use it for.
+Giras el mando → se mueve la mira, como con un ratón. ⇒ Turn the controller → the aim moves, like with a mouse.
+Giras el mando → se mueve el stick derecho, como si lo empujaras. ⇒ Turn the controller → the right stick moves, as if you pushed it.
+Inclina el mando como un volante → se mueve el stick izquierdo a los lados. ⇒ Tilt the controller like a steering wheel → the left stick moves sideways.
+El juego recibe el giroscopio tal cual, como si tuvieras un mando de PS4 conectado. ⇒ The game receives the gyroscope as is, as if you had a PS4 controller connected.
+Necesita «El juego ve: PS4». ⇒ It needs «Game sees: PS4».
+Stick izquierdo · horizontal ⇒ Left stick · horizontal
+Stick derecho · horizontal ⇒ Right stick · horizontal
+Usa el giroscopio del mando: muévelo para apuntar, mirar o conducir. ⇒ Use the controller's gyroscope: move it to aim, look or steer.
+«Al juego» necesita «El juego ve: PS4». Cámbialo arriba. ⇒ «To the game» needs «Game sees: PS4». Change it at the top.
+Cuándo funciona ⇒ When it works
+Para no mover la mira sin querer. ⇒ So the aim doesn't move by accident.
+Siempre ⇒ Always
+Con {0} pulsado ⇒ With {0} pressed
+Flick stick ⇒ Flick stick
+El stick derecho gira la cámara de golpe. Mejor junto a «Mueve el ratón». ⇒ The right stick snaps the camera around. Best together with «Moves the mouse».
+Elige antes arriba para qué quieres usar el giroscopio. ⇒ First choose above what you want to use the gyroscope for.
+Sensibilidad horizontal ⇒ Horizontal sensitivity
+Sensibilidad vertical ⇒ Vertical sensitivity
+Girar a los lados con ⇒ Turn sideways with
+Girar ⇒ Turning
+Inclinar ⇒ Tilting
+Invertir vertical ⇒ Invert vertical
+Subir el mando baja la mira ⇒ Raising the controller lowers the aim
+Suavizado ⇒ Smoothing
+Quita el temblor de la mano ⇒ Removes hand shake
+Giro máximo ⇒ Maximum turn
+Cuánto inclinar para girar del todo ⇒ How far to tilt for a full turn
+Zona muerta central ⇒ Center deadzone
+Mueve ⇒ Moves
+Ahora mismo ⇒ Right now
+Con Xbox 360 no se puede: ese mando no tiene giroscopio. Si lo cambias, esta opción se apaga y la app te avisa. ⇒ Not possible with Xbox 360: that controller has no gyroscope. If you switch, this option turns off and the app tells you.
+Solo sirve en juegos que ya usan el giroscopio del mando de PS4. La sensibilidad se cambia dentro del juego. ⇒ Only for games that already use the PS4 controller's gyroscope. Sensitivity is changed inside the game.
+Llega al juego ⇒ Reaches the game
+Giroscopio sin desvío ⇒ Gyroscope without drift
+Deja el mando quieto 3 s… ⇒ Keep the controller still for 3 s…
+Recalibrar ⇒ Recalibrate
+Conecta el mando para medir su giroscopio. ⇒ Connect the controller to measure its gyroscope.
+Giroscopio recalibrado. ⇒ Gyroscope recalibrated.
+Empujas el stick derecho → la cámara gira de golpe hacia ese lado. Girándolo en círculo das la vuelta. ⇒ Push the right stick → the camera snaps to that side. Rotate it to turn all the way around.
+Ajustar al juego ⇒ Adjust to the game
+Medir una vuelta ⇒ Measure one turn
+Pulsa y mira si el juego da la vuelta entera ⇒ Press it and see if the game does a full turn
+Tiempo del giro ⇒ Turn time
+Más bajo = más de golpe ⇒ Lower = snappier
+Solo girar, no mirar arriba ⇒ Only turn, don't look up
+Lo vertical se queda en el giroscopio ⇒ Vertical stays on the gyroscope
+Una vuelta ⇒ One turn
+¿Giró de más? Bájalo. ¿De menos? Súbelo. ⇒ Turned too far? Lower it. Not enough? Raise it.
+Ponte en el juego: en 3 segundos la cámara dará una vuelta. ⇒ Go to the game: in 3 seconds the camera will do one full turn.
+Inclinado {0}° ⇒ Tilted {0}°
+Conecta el mando para verlo en vivo ⇒ Connect the controller to see it live
+girando a la derecha ⇒ turning right
+girando a la izquierda ⇒ turning left
+En vivo · lo mismo que recibe el juego ⇒ Live · the same the game receives
+En vivo · {0} ⇒ Live · {0}
+Giro ⇒ Turn
+Inclinación ⇒ Tilt
+Izquierda ⇒ Left
+Derecha ⇒ Right
+Palanca ⇒ Stick
++ Shift a fondo ⇒ + Shift when pushed fully
+Mover el cursor ⇒ Move the cursor
+Zona muerta interior ⇒ Inner deadzone
+Zona muerta exterior ⇒ Outer deadzone
+Sensibilidad ⇒ Sensitivity
+Curvatura (Cóncava y En S) ⇒ Curvature (Concave and S-curve)
+Escala horizontal ⇒ Horizontal scale
+Escala vertical ⇒ Vertical scale
+Rotación ⇒ Rotation
+Ancho de las diagonales ⇒ Diagonal width
+Círculo ⇒ Circle
+Cuadrado ⇒ Square
+Bruto ⇒ Raw
+Zona muerta, curva de respuesta y lo que hace cada palanca. ⇒ Deadzone, response curve and what each stick does.
+Tu dedo ⇒ Your finger
+Lo que recibe el juego ⇒ What the game gets
+Lo que mueves ⇒ What you move
+La palanca funciona como ⇒ The stick works as
+Palanca {0} ⇒ {0} stick
+Invertir X ⇒ Invert X
+Invertir Y ⇒ Invert Y
+Recorrido ⇒ Travel
+Intercambiar palancas ⇒ Swap sticks
+Las dos: la izquierda hace de derecha y al revés ⇒ Both: the left acts as the right and vice versa
+Anti-rebote al soltar ⇒ Anti-snapback on release
+Quita el tirón al lado contrario al soltar de golpe ⇒ Removes the kick to the opposite side when you let go
+Botón al empujar a fondo ⇒ Button when pushed fully
+Pulsa un botón al llevar el stick al borde ⇒ Presses a button when the stick reaches the edge
+Pulsa ⇒ Press
+Activa primero «Botón al empujar a fondo». ⇒ First turn on «Button when pushed fully».
+‹  Cerrar opciones avanzadas ⇒ ‹  Close advanced options
+⚙  Opciones avanzadas de palancas  › ⇒ ⚙  Advanced stick options  ›
+El ancho de las diagonales solo cuenta si la palanca funciona como «Cruceta» o «W A S D». ⇒ Diagonal width only matters if the stick works as «D-pad» or «W A S D».
+La curvatura solo cambia las curvas Cóncava y En S. ⇒ Curvature only changes the Concave and S-curve curves.
+Cruceta: {0} ⇒ D-pad: {0}
+Teclas: {0} ⇒ Keys: {0}
+Ratón: {0} % ⇒ Mouse: {0} %
+Con el mando en modo normal no hay mando virtual: aquí se ve el mando físico. ⇒ In normal mode there's no virtual controller: this shows the physical one.
+Prueba ⇒ Test
+El {0} tal cual, sin los cambios de la app. ⇒ The {0} as is, without the app's changes.
+Lo mismo que ve el juego, con todos tus cambios. ⇒ The same as the game sees, with all your changes.
+Mando virtual ⇒ Virtual controller
+Mando físico ⇒ Physical controller
+Test de circularidad ⇒ Circularity test
+Gira las palancas despacio, pegadas al borde ⇒ Rotate the sticks slowly, against the edge
+Circularidad ⇒ Circularity
+Error medio ⇒ Average error
+Botones del mando ⇒ Controller buttons
+B0–B16 del {0} tal cual{1} ⇒ B0–B16 of the {0} as is{1}
+, y sus traseros (0 a 1). ⇒ , and its back buttons (0 to 1).
+Botones del juego ⇒ Game buttons
+B0–B16, como los ve el juego (0 a 1). ⇒ B0–B16, as the game sees them (0 to 1).
+De más ⇒ Extra
+Trasero ⇒ Back
+En modo normal: así llega el {0} a Windows. ⇒ In normal mode: this is how the {0} reaches Windows.
+Lo que manda el {0} antes de pasar por la app. ⇒ What the {0} sends before going through the app.
+Paquetes que llegan al juego · últimos 5 s ⇒ Packets reaching the game · last 5 s
+Vibrar 1 s ⇒ Vibrate 1 s
+Parar ⇒ Stop
+Sin parar ⇒ Don't stop
+{0} ms de media ⇒ {0} ms on average
+Sin datos ⇒ No data
+Vibrando 1 segundo… ⇒ Vibrating for 1 second…
+Ratón → mando ⇒ Mouse → controller
+Solo el ratón elegido hace de mando; otro ratón sigue moviendo el cursor. ⇒ Only the chosen mouse acts as controller; another mouse keeps moving the cursor.
+Lo que no asignes sigue funcionando como siempre. ⇒ What you don't assign keeps working as usual.
+Ratón que será el mando ⇒ Mouse that will be the controller
+Esperando un clic… ⇒ Waiting for a click…
+Haz clic con el ratón que quieras usar ⇒ Click with the mouse you want to use
+Elegido · {0} Hz ⇒ Chosen · {0} Hz
+Elegir otro con un clic ⇒ Choose another with a click
+Tu otro ratón (o el touchpad) sigue moviendo el cursor con normalidad. ⇒ Your other mouse (or the touchpad) keeps moving the cursor normally.
+Movimiento → stick ⇒ Movement → stick
+Cómo pasa el ratón al stick. ⇒ How the mouse becomes the stick.
+{0} (en vivo) ⇒ {0} (live)
+Anti-zona muerta ⇒ Anti-deadzone
+Vuelta al centro ⇒ Return to center
+Sin asignar (mueve el cursor) ⇒ Not assigned (moves the cursor)
+Sin asignar (hace lo normal) ⇒ Not assigned (does the usual)
+Ratón elegido: {0}. ⇒ Mouse chosen: {0}.
+Mantén el botón Shift y ⇒ Hold the Shift button and
+el mando cambia a esta capa. ⇒ the controller switches to this layer.
+Mantén el botón Shift ({0}) y el mando cambia a esta capa. ⇒ Hold the Shift button ({0}) and the controller switches to this layer.
+Shift (apagada) ⇒ Shift (off)
+Shift · {0} ⇒ Shift · {0}
+Mantener ⇒ Hold
+Alternar ⇒ Toggle
+Mientras mantienes el botón Shift, los botones hacen otra cosa. ⇒ While you hold the Shift button, the buttons do something else.
+Principal ⇒ Main
+{0} · Botón Shift ⇒ {0} · Shift button
+Este botón cambia de capa, así que en la Capa Shift no hace nada más. Para usar otro, vuelve a los ajustes de la capa. ⇒ This button switches layers, so it does nothing else in the Shift layer. To use another one, go back to the layer's settings.
+Una segunda configuración de botones. ⇒ A second set of buttons.
+Capa Shift activada ⇒ Shift layer on
+Apagada, el botón Shift hace lo normal ⇒ When off, the Shift button does its normal job
+Cómo se usa ⇒ How it's used
+Pulsar y alternar ⇒ Press to toggle
+Copiar la capa principal ⇒ Copy the main layer
+Toca un botón del dibujo para cambiar lo que hace en esta capa. Lo que no cambies (en gris) hace lo mismo que en la principal.{0} ⇒ Tap a button on the drawing to change what it does in this layer. What you don't change (in gray) does the same as in the main one.{0}
+Restablecer ⇒ Restore
+Ya hace lo mismo que en la capa principal. ⇒ It already does the same as in the main layer.
+Como principal ⇒ As in main
+Guardado ✓ ⇒ Saved ✓
+No hay cambios sin guardar en {0}. ⇒ There are no unsaved changes in {0}.
+Ahora el botón Shift es {0}. ⇒ The Shift button is now {0}.
+¿Sustituir los cambios de la Capa Shift por una copia de la principal? ⇒ Replace the Shift layer's changes with a copy of the main one?
+Capa principal copiada: ahora cambia solo lo que quieras. ⇒ Main layer copied: now change only what you want.
+Botones por zonas ⇒ Buttons by zone
+Solo el clic ⇒ Click only
+El panel no hace nada, ni siquiera al hundirlo. ⇒ The touchpad does nothing, not even when pressed in.
+Deslizas el dedo → se mueve el puntero. Pulsar el panel = clic. ⇒ Slide your finger → the pointer moves. Pressing the pad = click.
+El panel es un botón más. Lo que hace se elige en Botones, en «Panel táctil». ⇒ The touchpad is one more button. Choose what it does in Buttons, under «Touchpad».
+El juego recibe los dedos y el clic del panel tal cual, como con un mando de PS4. ⇒ The game receives the touches and the click as is, like with a PS4 controller.
+El panel grande del centro del mando: úsalo como ratón o divídelo en botones. ⇒ The big pad in the middle of the controller: use it as a mouse or split it into buttons.
+Toca una zona del dibujo, o la del mando, para cambiar lo que hace. ⇒ Tap a zone on the drawing, or on the controller, to change what it does.
+Clic der. ⇒ R click
+Clic izq. ⇒ L click
+Dos dedos ⇒ Two fingers
+Rueda ⇒ Wheel
+Lo que tocas aquí es lo que recibe el juego. ⇒ What you touch here is what the game receives.
+Pulsar el panel ⇒ Press the pad
+Zona {0} ⇒ Zone {0}
+Velocidad del puntero ⇒ Pointer speed
+Aceleración ⇒ Acceleration
+Deslizar rápido llega más lejos ⇒ Sliding fast goes further
+Pulsar el panel hace ⇒ Pressing the pad does
+Izq. / der. por mitad ⇒ Left / right by half
+Tocar = clic ⇒ Tap = click
+Un toque ligero, sin hundir el panel ⇒ A light tap, without pressing the pad in
+Dos dedos = rueda ⇒ Two fingers = wheel
+Desliza con dos dedos para subir o bajar ⇒ Slide with two fingers to go up or down
+Elegir lo que hace en Botones ⇒ Choose what it does in Buttons
+Con Xbox 360 no se puede: ese mando no tiene panel táctil. Si lo cambias, esta opción se apaga y la app te avisa. ⇒ Not possible with Xbox 360: that controller has no touchpad. If you switch, this option turns off and the app tells you.
+Solo sirve en juegos que ya usan el panel del mando de PS4 (por ejemplo, para abrir el mapa). ⇒ Only for games that already use the PS4 controller's touchpad (for example, to open the map).
+Touch ⇒ Touch
+Dividir el panel en ⇒ Split the pad into
+Hundir para activar ⇒ Press in to activate
+Hundir el panel (clic) o solo tocar ⇒ Press the pad in (click) or just touch it
+Dedo {0} ⇒ Finger {0}
+Clic del panel ⇒ Pad click
+Gana la última ⇒ Last one wins
+Gana la primera ⇒ First one wins
+Se anulan (stick quieto) ⇒ They cancel out (stick still)
+Teclado → mando ⇒ Keyboard → controller
+Las teclas que elijas hacen de botones del mando virtual. F8 suelta todo. ⇒ The keys you choose act as buttons of the virtual controller. F8 releases everything.
+Tecla ⇒ Key
+En el mando ⇒ On the controller
+Bloquear ⇒ Block
++ Añadir tecla ⇒ + Add key
+Ninguna tecla asignada todavía. ⇒ No key assigned yet.
+· usa la rueda para ver el resto ⇒ · use the wheel to see the rest
+Stick con teclas ⇒ Stick with keys
+Cómo se mueve el stick con W A S D. ⇒ How the stick moves with W A S D.
+Dos teclas opuestas ⇒ Two opposite keys
+Uso y seguridad ⇒ Use and safety
+Funciona en ⇒ Works in
+Tecla de emergencia ⇒ Emergency key
+Suelta todo al momento ⇒ Releases everything at once
+F8 siempre suelta todas las teclas y el mando virtual; no se puede cambiar. ⇒ F8 always releases every key and the virtual controller; it can't be changed.
+Vigilante ⇒ Watchdog
+Suelta solo si algo se atasca ⇒ Releases by itself if something gets stuck
+Empieza en ⇒ Starts at
+Llega a tope en ⇒ Reaches the limit at
+Al momento ⇒ Instantly
+Añadir tecla ⇒ Add key
+Motor izquierdo ⇒ Left motor
+Vibración fuerte: golpes, explosiones ⇒ Strong vibration: hits, explosions
+Fuerte ⇒ Strong
+Motor derecho ⇒ Right motor
+Vibración suave: pasos, motores ⇒ Light vibration: steps, engines
+Suave ⇒ Light
+Cuánto vibra cada motor del mando cuando el juego lo pide. ⇒ How much each motor vibrates when the game asks for it.
+Lo que pide el juego ahora ⇒ What the game is asking for now
+Para todos los juegos de este perfil. ⇒ For every game in this profile.
+Apágala si te molesta ⇒ Turn it off if it bothers you
+Probar ⇒ Test
+Probar izquierdo ⇒ Test left
+Probar derecho ⇒ Test right
+Probar los dos ⇒ Test both
+Este mando no vibra desde el PC: Windows no dice cómo pedírselo. Lo demás funciona igual. ⇒ This controller doesn't vibrate from the PC: Windows doesn't say how to ask for it. Everything else works the same.
+El Xbox tiene dos motores en las empuñaduras y uno en cada gatillo; los juegos solo piden los de las empuñaduras. ⇒ The Xbox has two motors in the grips and one in each trigger; games only use the ones in the grips.
+El {0} tiene dos motores, uno en cada empuñadura; no tiene en los gatillos. ⇒ The {0} has two motors, one in each grip; none in the triggers.
+Este mando no vibra desde el PC. ⇒ This controller doesn't vibrate from the PC.
+Vibrando 1 segundo con tus ajustes… ⇒ Vibrating for 1 second with your settings…
+Para usar esta función el mando debe estar en modo virtual. Pulsa «Aplicar a Ranura 1» para activarlo. ⇒ To use this feature the controller must be in virtual mode. Press «Apply to Slot 1» to turn it on.
+este apartado ⇒ this section
+{0} guardado en el perfil «{1}». ⇒ {0} saved in profile «{1}».
+¿Volver a lo último guardado en {0}?\n\nSe quitan los cambios sin guardar de este apartado. Los demás apartados no se tocan. ⇒ Go back to the last saved state in {0}?\n\nUnsaved changes in this section are removed. Other sections aren't touched.
+{0}: vuelto a lo último guardado. ⇒ {0}: back to the last saved state.
+▼ Más con la rueda ⇒ ▼ More with the wheel
+▼  Más opciones abajo · rueda del ratón ⇒ ▼  More options below · mouse wheel
+Esta opción puede ser peligrosa para algunos juegos, ¿estás de acuerdo en usar esta opción? ⇒ This option may be risky in some games. Do you agree to use it?
+Activa «Filtros del stick» con su interruptor para poder usarlos. ⇒ Turn on «Stick filters» with its switch to use them.
+Suavidad {0} ⇒ Smoothing {0}
+Vibración {0} ⇒ Vibration {0}
+Palancas · Opciones avanzadas ⇒ Sticks · Advanced options
+Solo ajustes de las palancas. Se aplican a la palanca {0}. ⇒ Stick settings only. They apply to the {0} stick.
+Filtros del stick ⇒ Stick filters
+●  Activados en este perfil ⇒ ●  On in this profile
+Apagados de fábrica ⇒ Off by default
+Todo lo que quita o añade temblor al stick, junto. ⇒ Everything that removes or adds stick shake, together.
+Filtro antitemblor ⇒ Anti-shake filter
+Suaviza el temblor de la mano. ⇒ Smooths out hand shake.
+Filtrado del stick ⇒ Stick filtering
+Izquierda: más suavidad. Derecha: micro-vibración para la ayuda de apuntado de algunos juegos. ⇒ Left: smoother. Right: micro-vibration for the aim assist of some games.
+Nivel ⇒ Level
+Vibración ▶ ⇒ Vibration ▶
+🔒  Actívalos con el interruptor para poder usarlos. ⇒ 🔒  Turn them on with the switch to use them.
+Vista previa ⇒ Preview
+El juego ⇒ The game
+Filtros del stick {0} en el perfil «{1}» (palanca {2}). Los demás perfiles no cambian. ⇒ Stick filters {0} in profile «{1}» ({2} stick). Other profiles don't change.
+Medir mi stick ⇒ Measure my stick
+Borrar centro inteligente ⇒ Delete smart center
+Borrar medición ⇒ Delete measurement
+Al soltar la palanca, el punto va al centro exacto. Elige el margen y pulsa «Aplicar». ⇒ When you let go of the stick, the point goes to the exact center. Choose the margin and press «Apply».
+Deja la palanca quieta 5 segundos. La app mide su centro y cuánto tiembla, y te propone la zona muerta más pequeña que no se mueve sola. Tú decides si la pones. ⇒ Leave the stick still for 5 seconds. The app measures its center and how much it shakes, and suggests the smallest deadzone that doesn't move on its own. You decide whether to use it.
+Centro desviado ⇒ Center drift
+X {0} · Y {1} ⇒ X {0} · Y {1}
+Temblor en reposo ⇒ Shake at rest
+Zona muerta recomendada ⇒ Recommended deadzone
+Ponla en «Zona muerta interior». ⇒ Set it in «Inner deadzone».
+ahora tienes {0} % ⇒ you have {0} % now
+Aún no has medido esta palanca. Suéltala y pulsa «Medir». ⇒ You haven't measured this stick yet. Let go of it and press «Measure».
+Centro inteligente ⇒ Smart center
+Al soltarla, la lleva al centro (dentro del margen). ⇒ When released, takes it to the center (within the margin).
+Medir otra vez ⇒ Measure again
+Medir ⇒ Measure
+{0}Dentro del anillo morado, al soltarla va al centro. Fuera de él, o si la mueves, no la toca. ⇒ {0}Inside the purple ring, it goes to the center when released. Outside it, or if you move it, nothing changes.
+Vista previa: aún no está aplicado. ⇒ Preview: not applied yet.
+El margen del {0} % ya está aplicado. ⇒ The {0} % margin is already applied.
+Aplicar {0} % ⇒ Apply {0} %
+Centro inteligente borrado en la palanca {0}. La {1} no cambia. ⇒ Smart center deleted on the {0} stick. The {1} one doesn't change.
+Centro inteligente con margen del {0} % aplicado a la palanca {1}. ⇒ Smart center with a {0} % margin applied to the {1} stick.
+Margen ⇒ Margin
+Midiendo… no toques la palanca ⇒ Measuring… don't touch the stick
+Has movido la palanca: suéltala y vuelve a pulsar «Medir». ⇒ You moved the stick: let go of it and press «Measure» again.
+Centro inteligente quitado de la palanca {0}. ⇒ Smart center removed from the {0} stick.
+Mediciones borradas ⇒ Measurements deleted
+Ver drivers ⇒ See drivers
+Falta instalarlos ⇒ Not installed yet
+Listos ⇒ Ready
+Esperando a que lo conectes… ⇒ Waiting for you to connect it…
+Detectado: {0} ⇒ Detected: {0}
+Detectados: {0} mandos ⇒ Detected: {0} controllers
+Aún no hay ningún mando ⇒ No controllers yet
+Conecta tu mando por cable o Bluetooth y pulsa ⇒ Connect your controller by cable or Bluetooth and press
+«+ Añadir mando» ⇒ «+ Add controller»
+Ningún mando se añade solo. ⇒ No controller is added automatically.
+Dos piezas que crean el mando virtual que ve el juego. Vienen incluidas: no se descarga nada. ⇒ Two pieces that create the virtual controller the game sees. They're included: nothing is downloaded.
+Tu mando ⇒ Your controller
+Xbox, PlayStation, Switch Pro, EasySMX o casi cualquier otro que use Windows. ⇒ Xbox, PlayStation, Switch Pro, EasySMX or almost any other that works with Windows.
+Añádelo a la lista ⇒ Add it to the list
+Elígelo de la lista. Después ya puedes cambiar botones, palancas y gatillos, y pulsar «Aplicar a Ranura 1». ⇒ Pick it from the list. Then you can change buttons, sticks and triggers, and press «Apply to Slot 1».
+Cambiar el idioma o el aspecto de la app ⇒ Change the app's language or look
+No se pudo crear el mando virtual: {0} ⇒ Couldn't create the virtual controller: {0}
+Máxima ⇒ Maximum
+Bloq Mayús ⇒ Caps Lock
+Shift der. ⇒ Right Shift
+Ctrl der. ⇒ Right Ctrl
+Win der. ⇒ Right Win
+Espacio ⇒ Space
+Mayús ⇒ Shift
+Táctil ⇒ Tactile
+Instrumento ⇒ Instrument
+Plano técnico ⇒ Blueprint
+Teclado y ratón como mando ⇒ Keyboard & mouse as controller
+Ajustes del botón ⇒ Button settings
+Prueba de botones ⇒ Button test
+Pulsa cualquier botón: se ilumina aquí y ves lo que recibe el juego. ⇒ Press any button: it lights up here and you see what the game receives.
+Lo que pasa ahora ⇒ What's happening now
+El aspecto de la app y los valores de fábrica del perfil activo. ⇒ How the app looks, and the factory defaults of the active profile.
+Calibración ⇒ Calibration
+Corrige el drift, el alcance y los gatillos del mando. ⇒ Fixes the controller's drift, range and triggers.
+Primero añade un mando con «+ Añadir mando». ⇒ First add a controller with «+ Add controller».
+Listo: drivers instalados. ⇒ Done: drivers installed.
+Instalado. Reinicia Windows para terminar. ⇒ Installed. Restart Windows to finish.
+No se instaló: hace falta el permiso de Windows. ⇒ Not installed: Windows' permission is needed.
+Falta un instalador o no es el oficial. No se instaló nada. ⇒ An installer is missing or isn't the official one. Nothing was installed.
+Ya hay una instalación en marcha. Espera a que termine. ⇒ An installation is already running. Wait for it to finish.
+Algo falló al instalar. Detalles: {0} ⇒ Something failed during installation. Details: {0}
+El driver no aparece tras instalar. Detalles: {0} ⇒ The driver doesn't show up after installing. Details: {0}
+Este modelo se hizo con su ficha técnica, pero aún nadie lo ha probado con uno de verdad.\n\nDebería ir bien. Si algo falla (un botón cambiado, el giroscopio al revés…), dilo y se arregla. ⇒ This model was built from its technical sheet, but nobody has tried it with a real one yet.\n\nIt should work fine. If something fails (a swapped button, the gyroscope reversed…), tell us and it'll be fixed.
+Este mando manda datos que no conozco.\n\nPara no inventarme botones, no lo leo. Los primeros datos quedan apuntados en el registro de errores de la app: con ellos se puede añadir su soporte. ⇒ This controller sends data I don't recognize.\n\nTo avoid making up buttons, I don't read it. The first data is noted in the app's error log: with it, support can be added.
+Sin mando ⇒ No controller
+El juego ve ⇒ Game sees
+Xbox 360 ⇒ Xbox 360
+Sin respuesta · {0} s ⇒ Not responding · {0} s
+Sin respuesta ⇒ Not responding
+Modo normal ⇒ Normal mode
+Teclado y ratón ⇒ Keyboard & mouse
+Llena ⇒ Full
+Ranura 1 · Activa ⇒ Slot 1 · Active
+Ranura 1 · {0} ⇒ Slot 1 · {0}
+Ranura 1 ⇒ Slot 1
+Quitar de Ranura 1 ⇒ Remove from Slot 1
+Pasar Ranura 1 aquí ⇒ Move Slot 1 here
+Aplicar a Ranura 1 ⇒ Apply to Slot 1
+(cable o receptor) ⇒ (cable or receiver)
+(cable o Bluetooth) ⇒ (cable or Bluetooth)
+Conecta «{0}»{1} para usar la Ranura 1. ⇒ Connect «{0}»{1} to use Slot 1.
+Conexión perdida ⇒ Connection lost
++  Añadir mando ⇒ +  Add controller
+Datos que no conozco ⇒ Unknown data
+En juego{0} ⇒ In game{0}
+Conectado{0} ⇒ Connected{0}
+En juego ⇒ In game
+Decir qué botón es cada uno… ⇒ Tell which button is which…
+Quitar mando ⇒ Remove controller
+«{0}» añadido a tu lista. ⇒ «{0}» added to your list.
+Es igual que «{0}».\n\n¿Usar los botones que ya me dijiste de ese mando? Con «No» se los dices otra vez. ⇒ It's the same as «{0}».\n\nUse the buttons you already told me for that controller? With «No» you tell them again.
+«{0}» quitado de la lista. ⇒ «{0}» removed from the list.
+Mando · {0} ⇒ Controller · {0}
+tu mando ⇒ your controller
+Perfiles de {0} ⇒ {0} profiles
+Exportar ⇒ Export
+⚠ Sin probar con mando real · ⇒ ⚠ Not tested with a real one ·
+debería ir bien ⇒ should work fine
+¿Qué es? ⇒ What's this?
+⚠ Este mando manda datos que no conozco ⇒ ⚠ This controller sends data I don't recognize
+⚠ Sin probar ⇒ ⚠ Not tested
+Sin probar con mando real ⇒ Not tested with a real controller
+Cambios sin guardar ⇒ Unsaved changes
+Hay cambios sin guardar en el perfil «{0}».\n\n¿Guardarlos antes de seguir? ⇒ There are unsaved changes in profile «{0}».\n\nSave them before continuing?
+Máximo 8 perfiles. ⇒ 8 profiles at most.
+Abrir con un juego… ⇒ Open with a game…
+Quitar el juego ({0}) ⇒ Remove the game ({0})
+Quitar perfil ⇒ Remove profile
+{0} · abierto ⇒ {0} · open
+{0} · el de ahora ⇒ {0} · the current one
+Perfil automático ⇒ Automatic profile
+¿Con qué juego se activa «{0}»?\n\nAl abrir ese juego, la app cambia sola a este perfil. Al cerrarlo, vuelve a «Normal». ⇒ Which game activates «{0}»?\n\nWhen you open that game, the app switches to this profile. When you close it, it goes back to «Normal».
+«{0}» se activará al abrir {1}. ⇒ «{0}» will activate when you open {1}.
+«{0}» ya no se activa solo con un juego. ⇒ «{0}» no longer activates with a game.
+Se cerró {0}: vuelve el perfil «Normal». ⇒ {0} was closed: back to the «Normal» profile.
+{0} abierto: perfil «{1}». ⇒ {0} opened: profile «{1}».
+Hay cambios sin guardar: guárdalos o restablécelos y cambio al perfil «{0}». ⇒ There are unsaved changes: save or restore them and I'll switch to profile «{0}».
+Borrar perfil ⇒ Delete profile
+¿Quitar el perfil «{0}»?\n\nSe borra con todos sus ajustes y no se puede deshacer. ⇒ Remove profile «{0}»?\n\nIt's deleted with all its settings and can't be undone.
+Perfil «{0}» quitado. ⇒ Profile «{0}» removed.
+＋  Nuevo perfil ⇒ ＋  New profile
+Si un juego ya estaba abierto ⇒ If a game was already open
+Reconectar ⇒ Reconnect
+Hay cambios sin guardar: guárdalos o restablécelos para cambiar de perfil. ⇒ There are unsaved changes: save or restore them to switch profile.
+Solo hay un perfil: crea otro para poder cambiar. ⇒ There's only one profile: create another to be able to switch.
+Perfil: {0}  ({1} de {2}) ⇒ Profile: {0}  ({1} of {2})
+Control D10 ya está abierto.\n\nCiérralo antes: icono junto al reloj → Salir. ⇒ Control D10 is already open.\n\nClose it first: icon next to the clock → Exit.
+Stick izq ↑ ⇒ L stick ↑
+Stick izq ↓ ⇒ L stick ↓
+Stick izq ← ⇒ L stick ←
+Stick izq → ⇒ L stick →
+Stick der ↑ ⇒ R stick ↑
+Stick der ↓ ⇒ R stick ↓
+Stick der ← ⇒ R stick ←
+Stick der → ⇒ R stick →
+○  Círculo ⇒ ○  Circle
+△  Triángulo ⇒ △  Triangle
+L3 (pulsar stick izq) ⇒ L3 (press L stick)
+R3 (pulsar stick der) ⇒ R3 (press R stick)
+Ratón VID {0} ⇒ Mouse VID {0}
+Dispositivo ⇒ Device
+ratón ⇒ mouse
+El programa dejó de responder: lo solté todo por seguridad. ⇒ The program stopped responding: I released everything for safety.
+El otro ratón dejó de llegar al cursor: lo solté todo por seguridad. ⇒ The other mouse stopped reaching the cursor: I released everything for safety.
+Soltado con F8. ⇒ Released with F8.
+Windows no dejó devolver el movimiento del otro ratón: lo solté todo por seguridad. ⇒ Windows didn't let the other mouse's movement through: I released everything for safety.
+Windows dejó de enseñar los ratones bloqueados: lo solté todo. ⇒ Windows stopped showing the blocked mice: I released everything.
+Cruz ⇒ Cross
+Triángulo ⇒ Triangle
+Cruceta arriba ⇒ D-pad up
+Cruceta abajo ⇒ D-pad down
+Cruceta izquierda ⇒ D-pad left
+Cruceta derecha ⇒ D-pad right
+izquierda ⇒ left
+derecha ⇒ right
+izquierdo ⇒ left
+derecho ⇒ right
+arriba ⇒ up
+abajo ⇒ down
+sus {0} perfiles ⇒ its {0} profiles
+Fijo ⇒ Toggle
+en bucle ⇒ loop
+NUEVO ⇒ NEW
+{0} y llega al {1} %. ⇒ {0} and reaches {1} %.
+{0} y llega al {1}–{2} %. ⇒ {0} and reaches {1}–{2} %.
+Zona muerta 0–{0} % ⇒ Deadzone 0–{0} %
+Máximo al {0} % ⇒ Maximum at {0} %
+2.ª etapa al {0} % ⇒ 2nd stage at {0} %
+Dispara al {0} % ⇒ Fires at {0} %
+mantienes ⇒ hold
+y {0} más ⇒ and {0} more
+· Turbo ⇒ · Turbo
+· Fijo ⇒ · Toggle
+· en bucle ⇒ · loop
+· {0} Hz ⇒ · {0} Hz
+Mandos ⇒ Controllers
+Pantalla ⇒ Screen
+Drivers ⇒ Drivers
++ Nuevo ⇒ + New
+8 direcciones ⇒ 8 directions
+Esc ⇒ Esc
+Tab ⇒ Tab
+Enter ⇒ Enter
+Ctrl ⇒ Ctrl
+Win ⇒ Win
+Alt ⇒ Alt
+VID {0} · PID {1} ⇒ VID {0} · PID {1}
+Ratón VID ⇒ Mouse VID
+y llega al {0} %. ⇒ and reaches {0} %.
+y llega al {0}–{1} %. ⇒ and reaches {0}–{1} %.
+● Grabar ⇒ ● Record
+● Parar ⇒ ● Stop
+■ Parar ⇒ ■ Stop
+{0} teclas asignadas ⇒ {0} keys assigned
+1 tecla asignada ⇒ 1 key assigned
+De ⇒ From
+{0} enciende / apaga ⇒ {0} turns on / off
+ejes {0} ⇒ axes {0}
+5 rondas ⇒ 5 rounds
+ANTES ⇒ BEFORE
+AHORA ⇒ NOW
+A fondo ⇒ Fully pressed
+{0} calibrada y guardada. ⇒ {0} calibrated and saved.
+{0} calibrado y guardado. ⇒ {0} calibrated and saved.
+(clic) ⇒ (click)
+{0} (clic) ⇒ {0} (click)
+tecla ⇒ key
+izquierdo (LT) ⇒ left (LT)
+derecho (RT) ⇒ right (RT)
+unas {0} h ⇒ about {0} h
+cargando ⇒ charging
+{0}  (ahora: {1}) ⇒ {0}  (now: {1})
+{0} puntos ⇒ {0} points
+{0}° (normal) ⇒ {0}° (normal)
+{0} % (normal) ⇒ {0} % (normal)
+Toca un botón del dibujo para cambiar lo que hace en esta capa. Lo que no cambies (en gris) hace lo mismo que en la principal. Cambiados: {0}. ⇒ Tap a button on the drawing to change what it does in this layer. What you don't change (in gray) does the same as in the main one. Changed: {0}.
+‹  Volver ⇒ ‹  Back
+◀ Suavidad ⇒ ◀ Smoothing
+✓  {0} % aplicado ⇒ ✓  {0} % applied
+⌫ Borrar ⇒ ⌫ Backspace
+✕  Cruz ⇒ ✕  Cross
+□  Cuadrado ⇒ □  Square
+y pulsa ⇒ and press
+morado ⇒ purple
+azul ⇒ blue
+celeste ⇒ sky blue
+verde ⇒ green
+amarillo ⇒ yellow
+naranja ⇒ orange
+rojo ⇒ red
+rosa ⇒ pink
+blanco ⇒ white
+activados ⇒ on
+apagados ⇒ off
+(0 a 1). ⇒ (0 to 1).
+Botón + ⇒ + button
+Botón Create ⇒ Create button
+Botón Options ⇒ Options button
+Botón PS ⇒ PS button
+Botón Select ⇒ Select button
+Botón Share ⇒ Share button
+Botón Start ⇒ Start button
+Botón Xbox ⇒ Xbox button
+Botón − ⇒ − button
+Botón □ ⇒ □ button
+Botón △ ⇒ △ button
+Botón ○ ⇒ ○ button
+Botón ✕ ⇒ ✕ button
+Bumper L ⇒ L bumper
+Bumper L1 ⇒ L1 bumper
+Bumper R ⇒ R bumper
+Bumper R1 ⇒ R1 bumper
+Gatillo L2 ⇒ L2 trigger
+Gatillo R2 ⇒ R2 trigger
+Gatillo ZL ⇒ ZL trigger
+Gatillo ZR ⇒ ZR trigger
+Buscar otro .exe en el PC… ⇒ Find another .exe on the PC…
+→ {0} ⇒ → {0}
+Mando compatible con Xbox ⇒ Xbox-compatible
+Mando compatible con PS4 ⇒ PS4-compatible
+Nacon Revolution Unlimited (receptor) ⇒ Nacon Revolution Unlimited (receiver)
+Deslizador ⇒ Slider
+Dial ⇒ Dial
+Timón ⇒ Rudder
+Potencia ⇒ Throttle
+Acelerador ⇒ Accelerator
+Freno ⇒ Brake
+Antes de empezar ⇒ Before you start
+Entendido ⇒ Got it
+Acerca de ⇒ About
+No la uses en juegos con antitrampas ⇒ Don't use it in games with anti-cheat
+Pueden tomar un mando virtual por una trampa y bloquear tu cuenta. La app no intenta ocultarse de ellos. ⇒ They may take a virtual controller for a cheat and ban your account. The app doesn't try to hide from them.
+Sin garantía ⇒ No warranty
+Es gratis y de código abierto. La usas bajo tu responsabilidad: el autor no responde de bloqueos de cuentas, pérdidas ni daños. ⇒ It's free and open source. You use it at your own risk: the author isn't liable for account bans, losses or damage.
+No es una app oficial ⇒ Not an official app
+No tiene relación con Microsoft, Sony, Nintendo ni EasySMX. Sus nombres solo dicen con qué mandos funciona. ⇒ It isn't affiliated with Microsoft, Sony, Nintendo or EasySMX. Their names only say which controllers it works with.
+No envía nada ⇒ It sends nothing
+No se conecta a internet. Tus perfiles y ajustes se quedan en tu PC. ⇒ It never connects to the internet. Your profiles and settings stay on your PC.
+Privacidad y permisos ⇒ Privacy and permissions
+Licencia ⇒ License
+Programas de terceros ⇒ Third-party software
+Apoyar el proyecto ⇒ Support the project
+No se pudo abrir. Está en la carpeta del programa, en app\legal. ⇒ Couldn't open it. It's in the program folder, in app\legal.

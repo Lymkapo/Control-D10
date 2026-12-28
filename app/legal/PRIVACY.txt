@@ -1,0 +1,80 @@
+CONTROL D10 · PRIVACY AND PERMISSIONS
+
+In short: the app never connects to the internet and sends nothing to anyone. It has no accounts, ads or statistics.
+Everything it saves stays on your PC.
+
+
+WHAT IT SAVES AND WHERE
+
+  %APPDATA%\Control D10
+      Your profiles and settings, the controllers you add (name, model, serial number and port) and the games you link to a
+      profile.
+      Also three short logs: app errors, controller disconnections and what was done when Windows started.
+  %LOCALAPPDATA%\Control D10
+      Controller drawings that are already made, so the app opens faster.
+  The program folder
+      Logs of what was done with administrator permission.
+
+"Copy report" (in Settings) only copies some text to the clipboard. It first removes your user name, your PC name and serial
+numbers. You decide whether to paste it anywhere.
+
+
+WHAT IT LOOKS AT WHILE IT IS OPEN
+
+  - The connected controllers and what you press on them.
+  - The names of the programs that are open and which one is in front: to change profile with the game and to know where a
+    feature should work.
+  - The keyboard and mouse, only while you use them as a controller: it has to see each key to turn it into a button.
+    It does not save what you type. F8 releases everything.
+  - The Windows log about USB devices, only if the controller drops out, to find out whether it was the cable.
+  - The piece of screen behind its own windows, to draw them. It is not saved.
+
+
+WHY IT ASKS FOR ADMINISTRATOR PERMISSION
+
+Windows asks you every time. The app only needs it to:
+
+  1. Install and uninstall Control D10.
+  2. Install the HidHide and ViGEmBus drivers and Microsoft's Visual C++, which HidHide needs, if they are missing.
+  3. With an Xbox controller in Slot 1: close a Windows access point called XboxGIP, and open it again afterwards.
+     Browsers and some games see every Xbox controller through it, even hidden ones, so each button would count twice.
+     While it is closed, only Windows and administrators can use it. No file and no Registry entry is changed: if anything
+     goes wrong, restarting Windows puts it back as it was.
+  4. "Reconnect" an EasySMX D10: it is like unplugging it and plugging it back in.
+
+
+WHAT IT CHANGES IN WINDOWS WITHOUT ASKING
+
+  - While a controller is in Slot 1, HidHide hides it from other programs. When you remove it or exit, it is visible again.
+  - When Windows starts, "Control D10 · devolver el mando" runs for a moment: if the power went out with a controller hidden,
+    it shows it again and closes.
+
+Uninstalling undoes all of this. The drivers and your settings stay, unless you say they should be deleted.
+
+
+DRIVERS
+
+HidHide and ViGEmBus are made by Nefarius Software Solutions e.U. and are included exactly as their author published them, with
+their signature. ViGEmBus no longer gets new versions: it works, but nobody will fix it if a future Windows breaks it.
+
+HidHide comes with its own update checker (nefarius_HidHide_Updater), which Windows opens when you sign in and once a day. That
+program does use the internet; it is not part of Control D10 and gets nothing from it. If you don't want it, turn it off in Task
+Manager (Startup apps) and in Task Scheduler.
+
+
+GAMES WITH ANTI-CHEAT
+
+Do not use Control D10 in them. They may take a virtual controller for a cheat and ban your account. The app does not try to hide.
+
+
+NO WARRANTY
+
+Control D10 is free and open source (GNU GPL version 3, file LICENSE.txt). It is provided as is, without warranty of any kind,
+and you use it at your own risk.
+
+
+TRADEMARKS
+
+Control D10 is not an official app. It is not affiliated with Microsoft, Sony, Nintendo or EasySMX. Xbox, PlayStation, DualShock,
+DualSense, Nintendo Switch, EasySMX and the other names and symbols belong to their owners: here they only say which controllers
+it works with.

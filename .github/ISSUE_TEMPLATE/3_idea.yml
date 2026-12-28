@@ -1,0 +1,9 @@
+name: An idea · Una idea
+description: Something you'd like the app to do · Algo que te gustaría que hiciera la app
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like, and what for? · ¿Qué te gustaría y para qué?
+    validations: {required: true}
